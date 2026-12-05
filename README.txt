@@ -54,6 +54,9 @@ Diese Übersetzung ist auf dem Stand vom 2026-12-05. Die originalen deutschen Ü
 - Entfernung von Leerzeichen vor Auslassungspunkten, wenn Wortteile weggelassen werden
   („Sil ... Silvanus führe das Licht“ -> „Sil… Silvanus führe das Licht“ uvm.),
 
+- Verwendung von Klammern bei Regieanweisungen zur Unterscheidung von gesprochenen Inhalten
+  („Später mit dem Würfel herumspielen.“ -> „(Später mit dem Würfel herumspielen.)“, „Vom Altar abwenden. Für das Ritual ist später noch Zeit.“ -> „(Vom Altar abwenden. Für das Ritual ist später noch Zeit.)“ uvm.)
+
 - Änderung der Kommasetzungen bei Infinitivsätzen zur Verbesserung der Lesbarkeit
   (ohne Komma, wenn die Infinitivgruppe aus weniger als drei Wörtern besteht und kein erweiteter Infinitiv ist),
 
