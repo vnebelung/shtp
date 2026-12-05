@@ -1,6 +1,6 @@
 // creator: Shai Hulud
 // game: Shai Huluds Text-Patch
-// date: 2025-12-29, 21:51
+// date: 2026-12-05, 14:22
 // Caution: This file is in UTF-8 format because it uses several special characters of non-english languages
 
 @34003 = ~Die glitzernde goldene Krone sieht beeindruckend aus, aber sie ist aus schlichtem Katzengold gefertigt und ihre „Edelsteine“ sind lediglich gefärbte Glasstückchen. Auf dem Kopf getragen, erlaubt die Krone dem Träger, sich mehr Zauber einzuprägen, aber füllt den Kopf des Trägers gleichzeitig mit falschem Wissen.
@@ -417,6 +417,7 @@ Die Art der beschworenen Geister wird zufällig aus allen dem Schamanen auf sein
 @34179 = ~Ihr habt die Tätowierungen auf den Unterarmen Eurer Angreifer gesehen?~
 @34181 = ~Habt Ihr die Tätowierungen auf den Unterarmen Eurer Angreifer gesehen? Die Sonne am Horizont? Das ist das Wappen von Caelar Silberweiß.~
 @34184 = ~Wo finde ich diese Caelar?~
+@34189 = ~Nicht wenn es sich vermeiden lässt.~
 @34190 = ~Wenn Euch meine Einstellung stört, dann … Eigentlich ist es mir egal, ob Euch meine Einstellung stört.~
 @34191 = ~Sie ist der Grund, warum Baldurs Tor gerade in Menschenmassen ertrinkt. Ihr Kreuzzug im Norden hat Tausende vertrieben. Viele flohen hierher. Weitere sind unterwegs.~
 @34192 = ~Ihr Kreuzzug im Norden hat Tausende vertrieben. Die meisten von ihnen sind hierhergekommen, und es hört sich so an, als ob die Übrigen auf dem Weg sind.~
@@ -1097,6 +1098,7 @@ Ich sing für dich dieses Liebeslied …~
 @35258 = ~Lasst mich raten, Skie hat sich der Flammenden Faust angeschlossen und plant, mit Euch nordwärts zu reisen.~ [BD35258]
 @35259 = ~Ihr wisst davon?~
 @35260 = ~Sich den ganzen Weg über wunde Füße, unordentliches Haar und abgebrochene Fingernägel beschwerend, kein Zweifel.~
+@35261 = ~Nicht wenn ich ein Wörtchen mitzureden habe.~
 @35262 = ~Wenn Ihr das schon wisst, dann ist alles gesagt.~
 @35264 = ~Mein Schatz Skie hat viele Talente. Unauffälligkeit ist keines davon. Ja, ich weiß von ihrem Meisterplan. Bence Duncan, der Mann, der ihre Aufnahme in die Faust arrangiert hat, ist … ein Freund.~ [BD35264]
 @35265 = ~Warum lasst Ihr Eure Tochter eine solch gefährliche Reise unternehmen?~
@@ -1169,7 +1171,7 @@ Zeitaufwand: 6
 Bereich: 1 Wesen
 Rettungswurf: Ja (gg. Zauber)
 
-Das Ziel des Zaubers muss einen Rettungswurf mit einem Malus von –2 gegen Zauber bestehen. Scheitert es, wird sein Verstand kurzzeitig in der spirituellen Welt weggeschlossen. Während dieser Zeit kann das Wesen keinerlei Aktionen tätigen, die bewusstes Handeln erfordern, wie z. B. Angreifen, Gegenstände benutzen oder Zauber wirken. Geister, magische Wesen, Elementare und geisterhafte Untote müssen sogar einen Rettungswurf mit einem Malus von –4 gegen Zauber bestehen, um den Auswirkungen zu entgehen. „Spirituelle Fessel“ wird von Zaubern und Fähigkeiten blockiert, die gegen die Auswirkung von Schwachsinn schützen.~
+Das Ziel des Zaubers muss einen Rettungswurf mit einem Malus von –2 gegen Zauber bestehen. Scheitert es, wird sein Verstand kurzzeitig in der spirituellen Welt weggeschlossen. Während dieser Zeit kann das Wesen keinerlei Aktionen tätigen, die bewusstes Handeln erfordern, wie zum Beispiel Angreifen, Gegenstände benutzen oder Zauber wirken. Geister, magische Wesen, Elementare und geisterhafte Untote müssen sogar einen Rettungswurf mit einem Malus von –4 gegen Zauber bestehen, um den Auswirkungen zu entgehen. „Spirituelle Fessel“ wird von Zaubern und Fähigkeiten blockiert, die gegen die Auswirkung von Schwachsinn schützen.~
 @35361 = ~Geisterfeuer
 
 Grad: 4
@@ -1427,7 +1429,7 @@ Der Schamane schlüpft in einen Raum zwischen der Geisterwelt und der Materielle
 @35609 = ~Vielleicht werde ich einfach schlafen gehen …~
 @35610 = ~Brennholz holen! Ja, das kann ich tun!~
 @35611 = ~Ihr macht Witze, oder? Ein Mann mit meinen Talenten soll Zunder sammeln? Nein, ich werde die Gegend erkunden und sicherstellen, dass wir keine unangenehmen Überraschungen erleben.~ ~Ihr macht Witze, oder? Eine Frau mit meinen Talenten soll Zunder sammeln? Nein, ich werde die Gegend erkunden und sicherstellen, dass wir keine unangenehmen Überraschungen erleben.~
-@35612 = ~Diese Leute sind drei ganze Tage ohne Pause gereist. Wenn wir das Tempo weitergehen, sind sie tot, bevor sie Caelar auch nur nahe gekommen sind.~
+@35612 = ~Diese Leute sind drei ganze Tage ohne Pause gereist. Wenn wir das Tempo weitergehen, sind sie tot, bevor sie Caelar auch nur nahegekommen sind.~
 @35613 = ~Passt auf, wenn Ihr unbedingt etwas tun müsst: Die Männer sammeln Feuerholz, und je weniger Zeit außerhalb des Lagers verbracht wird, desto sicherer ist es für alle.~
 @35614 = ~Vielleicht werde ich mich einfach ausruhen.~
 @35615 = ~Brennholz holen! Ja, das kann ich tun!~
@@ -1601,7 +1603,7 @@ Der Schamane schlüpft in einen Raum zwischen der Geisterwelt und der Materielle
 @35803 = ~Wir werden sehen. Sprecht, aber bleibt auf Distanz.~
 @35804 = ~Meine Handlungen sprechen eine deutlichere Sprache als alle Worte zwischen uns, „Strahlende Dame“.~
 @35805 = ~Ihr seid das letzte Jahr durch das Land getost und habt durch Eure Handlungen das Schicksal von Nationen geformt. Ich beabsichtige, nicht weniger zu tun.~ [BD35805]
-@35807 = ~Wir stehen an der Schwelle zu einem neuen Zeitalter. Eines Tages wird ganz Faerûn auf diesen Moment zurückblicken und sagen: „Damals. Damals hat sich alles verändert.“~ [BD35807]
+@35807 = ~Wir stehen an der Schwelle zu einem neuen Zeitalter. Eines Tages wird ganz Faerûn auf diesen Moment zurückblicken und sagen: „Damals – damals hat sich alles verändert.“~ [BD35807]
 @35809 = ~Was mich hergebracht hat, seid Ihr, Euer Versuch, mein Leben zu beenden, und der Schaden, den Ihr am ganzen Land angerichtet habt.~
 @35810 = ~Das Schicksal und die Klingen der Attentäter, die Ihr gesandt habt, um mich zu töten, haben mich hergeführt.~
 @35811 = ~Der Druck des Rates der Vier und die Bezahlung, die sie mir angeboten haben, haben mich hierhergebracht. Auch wenn die Gelegenheit Euch umzubringen Grund genug wäre.~
@@ -1650,7 +1652,7 @@ Der Schamane schlüpft in einen Raum zwischen der Geisterwelt und der Materielle
 @35864 = ~Dann flieht. Ich werde Euch finden. Und wenn ich das tue, werden mich nicht einmal die Mauern Drachenspeers von Euch fernhalten können.~
 @35866 = ~Überheblichkeit? Ich diene den Göttern … Ihr dient den Korrupten, den Ignoranten, den von Besitz, Gold und Macht Besessenen. Soll das auch Euer Vermächtnis werden, <CHARNAME>? Steht Ihr für ihre Ziele ein oder für etwas Größeres?~ [BD35866]
 @35870 = ~Versucht Ihr grundsätzlich, jene zu ermorden, die Ihr als Freunde gewinnen wollt?~ ~Versucht Ihr grundsätzlich, jene zu ermorden, die Ihr als Freundinnen gewinnen wollt?~
-@35872 = ~Ihr und ich werden uns wieder treffen, da bin ich mir sicher. Wir müssen uns nicht als Feinde begegnen. Denkt noch eimal über Eure Richtung nach, <CHARNAME>, ich flehe Euch an.~ [BD35872]
+@35872 = ~Ihr und ich werden uns wieder treffen, dessen bin ich mir sicher. Wir müssen uns nicht als Feinde begegnen. Denkt noch eimal über Eure Richtung nach, <CHARNAME>, ich flehe Euch an.~ [BD35872]
 @35873 = ~Der Druck der Großherzöge und Eure eigenen fehlgeleiteten Überzeugungen werden jede Übereinkunft, die wir diese Nacht treffen könnten, verschmutzen. Fürs Erste werde ich meinem eigenen Pfad folgen, und Ihr solltet das Gleiche tun. Wir werden wieder miteinander sprechen. Das habe ich vorausgesehen.~ [BD35873]
 @35876 = ~Seid das nicht. Ich bin Herr meines eigenen Schicksals. Nichts ist vorherbestimmt.~ ~Seid das nicht. Ich bin Herrin meines eigenen Schicksals. Nichts ist vorherbestimmt.~
 @35881 = ~Ihr seid der Held. Die Herzöge sagen, Ihr trefft die Entscheidung.~ ~Ihr seid die Heldin. Die Herzöge sagen, Ihr trefft die Entscheidung.~
@@ -2335,7 +2337,7 @@ Der Schamane schlüpft in einen Raum zwischen der Geisterwelt und der Materielle
 @36613 = ~Wenn Ihr Euch wieder eingekriegt habt – und ich hoffe, Ihr kriegt Euch wieder ein –, dann kommt zu mir.~ [BD36613]
 @36615 = ~Seht Ihr, das ist genau das, womit ich ein Problem habe.~ [BD36615]
 @36616 = ~Schön, ich verschwinde.~ [BD36616]
-@36617 = ~Es ist schlimm. Ich kann nicht bei Euch bleiben. Nicht, wenn Ihr so sein wollt.~ [BD36617]
+@36617 = ~Es ist schlimm. Ich kann nicht bei Euch bleiben. Nicht wenn Ihr so sein wollt.~ [BD36617]
 @36618 = ~Ihr wollt mich nicht mehr in Eurer Nähe haben, <CHARNAME>?~ [BD36618]
 @36619 = ~Es ist nichts Persönliches, Neera. Ich tue nur, was das Beste für alle ist.~
 @36620 = ~Ich kann es nicht ertragen, dass Ihr jemanden anschreit, der nicht mehr da ist.~
@@ -2942,7 +2944,7 @@ Mithilfe dieses Zaubers ruft der Anwender geisterhafte Kreaturen herbei, die üb
 @37511 = ~Es ist immer besser, irgendetwas zu tun, als gar nichts. Richtig, Boo?~ [BD37511]
 @37512 = ~Es ist immer besser, irgendetwas zu trinken als gar nichts. Wo kann Voghiln hier ein Bier auftreiben?~ [BD37512]
 @37513 = ~Und wer, bitte schön, seid Ihr?~ [BD37513]
-@37514 = ~Oh, ja? Also, was war bei der Eberfellbrücke los? Wisst Ihr, wie viele von unseren Leuten Lathander verehren? Oder Tempus? Und Ihr brennt das Zeichen vom toten Gott des verdammten Mordes in den Boden, auf dem er gestorben ist? Großartig, das wird die Moral der Truppen auf JEDEN FALL so richtig steigern …~ [BD37514]
+@37514 = ~Oh, ja? Also, was war bei der Eberfellbrücke los? Wisst Ihr, wie viele von unseren Leuten Lathander verehren? Oder Tempus? Und Ihr brennt das Zeichen des toten Gottes des verdammten Mordes in den Boden, auf dem er gestorben ist? Großartig, das wird die Moral der Truppen auf JEDEN FALL so richtig steigern …~ [BD37514]
 @37515 = ~Haither, bitte, zeigt ein WENIG Anstand …~ [BD37515]
 @37516 = ~Der Verdacht der Generalin ist begründet. Ihr solltet wissen, dass ich ein Kind von Bhaal bin, genau wie Sarevok. Aber ich versichere Euch, ein Vater ist alles, was wir teilen.~
 @37517 = ~Etikette scheinen für Generalin Steinhand nicht so wichtig zu sein.~
@@ -2966,7 +2968,7 @@ Mithilfe dieses Zaubers ruft der Anwender geisterhafte Kreaturen herbei, die üb
 @37536 = ~Ihr seid äußerst scharfsinnig. Und so sehr es mir widerstrebt, Generalin Steinhand zuzustimmen, hat sie in dem Punkt recht.~ [BD37536]
 @37537 = ~Wie es so will, gibt es ein wenig von hier entfernt eine Sache, die unsere Aufmerksamkeit erfordert. Es geht das Gerücht um, dass Caelars Streitkräfte ihre Vorräte mittels Höhlen unter Burg Drachenspeer nachfüllen. Wir haben eine grobe Vorstellung, wo der Eingang sein könnte: jenseits des Pass des toten Mannes, wie die Einheimischen ihn nennen.~ [BD37537]
 @37538 = ~Das setzt allerdings voraus, dass die Informationen darüber stichhaltig sind. Folter liefert einem in der Regel Antworten, aber sie liefert einem nicht immer die Wahrheit.~ [BD37538]
-@37541 = ~Ich komme den ganzen Weg von Baldurs Tor und Ihr wollt, dass ich noch ein bisschen weiter gehe? Da fühle ich mich nicht sehr willkommen, Torsin de Lancie.~
+@37541 = ~Ich komme den ganzen Weg von Baldurs Tor und Ihr wollt, dass ich noch ein bisschen weitergehe? Da fühle ich mich nicht sehr willkommen, Torsin de Lancie.~
 @37542 = ~Ihr würdet mein Talent für eine einfache Aufklärungsmission verschwenden?~
 @37543 = ~He. Das sind Worte, die niemand, der sie gesprochen hat, jemals bereut hat …~
 @37544 = ~Was redet Ihr da eigentlich, Affe? Burg Drachenspeer liegt keinen Kilometer von hier entfernt und Ihr möchtet, dass wir Höhlenforscher werden? (Noch dazu in Höhlen, die vielleicht gar nicht da sind!)~
@@ -3080,7 +3082,7 @@ Mithilfe dieses Zaubers ruft der Anwender geisterhafte Kreaturen herbei, die üb
 @37658 = ~Ich hoffe, Ihr irrt Euch.~
 @37659 = ~Sicher wird er es. Eine Brotkruste, ein wenig Käse und ich kann loslegen.~
 @37660 = ~Ihr wisst nichts über mich.~
-@37661 = ~Ihr glaubt, über das zu spotten, was Ihr fürchtet, wird die Macht dessen über Euch verringern. Aber zu recht habt Ihr Angst. Ich habe über Euch gewacht, während Ihr geschlafen habt.~
+@37661 = ~Ihr glaubt, über das zu spotten, was Ihr fürchtet, wird die Macht dessen über Euch verringern. Aber zu Recht habt Ihr Angst. Ich habe über Euch gewacht, während Ihr geschlafen habt.~
 @37662 = ~Ihr fühlt Euch ängstlich? Verständlich. Ich habe über Euch gewacht, während Ihr geschlafen habt.~
 @37663 = ~Ihr stellt die falschen Fragen. Kümmert Euch nicht darum, wer ich bin. Was zählt ist, wer Ihr seid – und zu was Ihr werdet.~
 @37664 = ~Zu „was“ ich werde?~
@@ -3136,7 +3138,7 @@ Mithilfe dieses Zaubers ruft der Anwender geisterhafte Kreaturen herbei, die üb
 @37723 = ~Ich habe Euren Tod gesehen.~
 @37725 = ~Ich werde Euch Beeindruckendes zeigen, Magier. Wenn ich entkomme, werde ich Euch jagen.~
 @37726 = ~Die Wahrheit wird ans Licht kommen. Vielleicht nicht heute oder morgen, aber bald.~
-@37727 = ~Ich werde hier einen Weg heraus finden. Und wenn ich das geschafft habe, dann werde ich Euch finden. Der Tag wird kommen, Ihr Teufel. Euer Ende ist näher, als Ihr es vermutet.~
+@37727 = ~Ich werde hier einen Weg herausfinden. Und wenn ich das geschafft habe, dann werde ich Euch finden. Der Tag wird kommen, Ihr Teufel. Euer Ende ist näher, als Ihr es vermutet.~
 @37728 = ~Nur wenige sind sich ihrer eigenen Verwundbarkeit mehr bewusst als ich, das versichere ich Euch.~ [BD37728]
 @37729 = ~Ihr werdet diesem Ort entkommen. Wir werden uns wieder begegnen. Fürchtet diese Begegnung, Kind von Bhaal. Wir haben gemeinsam einen noch so langen Weg vor uns.~ [BD37729]
 @37730 = ~Möglicherweise eine Unvermeidbarkeit … aber Eure Augen sagen etwas anderes. Was habt Ihr GESEHEN?~ [BD37730]
@@ -3764,7 +3766,7 @@ Lasst uns an einem ruhigen Ort herumtoben.~
 @38427 = ~Baldurs Tor? Dieses Diebes- und Piratenloch hat einen Helden? Seit wann?~ ~Baldurs Tor? Dieses Diebes- und Piratenloch hat eine Heldin? Seit wann?~
 @38429 = ~Vieles hat sich während Eurer Zeit geändert, denke ich. Ihr wisst nicht, was aus Baldurs Tor wurde. Namen wie Belt und Silberschild und Sarevok bedeuten Euch nichts.~
 @38431 = ~Sarevok. Ifearnan hat diesen Namen ab und zu erwähnt …~
-@38435 = ~Das einzige, jetzt, da Sarevok tot ist.~
+@38435 = ~Das Einzige, jetzt, da Sarevok tot ist.~
 @38436 = ~Ihr meint, der Mann, der hier EINDRINGT. Ja, ich kann Euch von Ifearnan erzählen. Er ist nicht so, wie er scheint. Er spielt den frommen Priester, oh ja, den spielt er gut … Aber ich höre ihn in der Nacht, ihn und seine Diener, wie sie mit ihrem dunklen Meister sprechen.~
 @38438 = ~Dunkler Meister? Ifearnan dient Caelar Silberweiß.~
 @38441 = ~Ich bin kein Magier. Es klang für mich wie ausgemachter Unsinn. Es ging bei ihnen immer um göttliches Blut und die Ankunft des Kindes irgendeines toten Gottes des Mordes …~
@@ -4021,7 +4023,7 @@ Was ist es?~ [BD38743]
 @38777 = ~Ihr habt meinen Dank. Ohne Eure Hilfe wären wir jetzt sicher tot.~ [BD38777]
 @38778 = ~Habt Ihr etwas anderes erwartet, wenn Ihr mit dem Kopf voran in die Neun Höllen vorstürmt?~
 @38779 = ~Glaubt nicht, dass Ihr bereits gerettet seid, Kreuzzügler. Ihr lebt nur noch, weil Ihr für mich vielleicht noch von Nutzen sein könnt.~
-@38780 = ~Es gibt nicht weit entfernt von hier eine Brücke, die zu einem grauen Steinturm führt. Als ich Calear das letzte Mal gesehen habe, ist sie direkt darauf zugesteuert, verfolgt von Ifearnan.~ [BD38780]
+@38780 = ~Es gibt nicht weit entfernt von hier eine Brücke, die zu einem grauen Steinturm führt. Als ich Calear das letzte Mal gesehen habe, ist sie direkt darauf zugesteuert, direkt hinter Ifearnan her.~ [BD38780]
 @38781 = ~Geht zum Portal. Kehrt nach Drachenspeer zurück und betet, dass ich dies beenden kann, bevor die Teufel Euch auseinanderreißen.~
 @38782 = ~Ihr meint diesen dunklen, unheilvollen Turm dort drüben? Ich nehme nicht etwa an, dass es einen weniger mysteriösen und Unheil versprechenden Turm in diesem Gebiet gibt? Nein, natürlich nicht, das wäre ja zu einfach. Na gut, ich gehe.~
 @38783 = ~Dann ist das der Ort, an den ich gelangen muss.~
@@ -4383,13 +4385,13 @@ Was ist es?~ [BD38743]
 @39200 = ~Sie hat eine Menge gelernt, auch wenn ich nicht glaube, dass es die Lektionen sind, die Ihr sie aus ihren Erfahrungen lernen lassen wolltet.~
 @39201 = ~Die bessere Frage ist, wo meine ist.~ [BD39201]
 @39202 = ~Ich wurde im Orden der Aster aufgezogen. Meine Aasimar-Herkunft und der Name Silberweiß haben mir einen ehrenhaften Platz als Paladin des Morgenfürsten gesichert. Oder zumindest dachte ich das zu der Zeit. Ich hatte damals so viel Selbstbewusstsein, solche Gewissheit in meinen Zielsetzungen. Ich wusste, dass ich große Bedeutung erlangen würde, in meinem Herzen wusste ich es.~ [BD39202]
-@39204 = ~Alles, was meinen Aufstieg verhinderte, waren meine Vorgesetzten im Orden. Sie versuchten, mir Demut zu lehren, das verstehe ich jetzt. Aber ich konnte mich nie dazu bringen, mich ihrer Autorität zu beugen … keiner Autorität, außer der Lathanders. Aber vielleicht noch nicht einmal das.~ [BD39204]
+@39204 = ~Alles, was meinen Aufstieg verhinderte, waren meine Vorgesetzten im Orden. Sie versuchten, mir Demut zu lehren, das verstehe ich jetzt. Aber ich konnte mich nie dazu bringen, mich ihrer Autorität zu beugen … keiner Autorität außer der Lathanders. Aber vielleicht noch nicht einmal das.~ [BD39204]
 @39205 = ~Ich sollte die Bibliothek bewachen mitsamt den Bänden, die darin standen, denn sie enthielten das Wissen, das für den Erfolg des Ordens im Kampf gegen die Dunkelheit entscheidend war.~
 @39206 = ~Mir wurde aufgetragen, auf die Bibliothek aufzupassen, um die Schätze in ihrem Inneren zu schützen, da sie Wissen enthielten, welches ungemein wichtig für den Erfolg des Ordens im Kampf gegen die Dunkelheit war. Ich habe dieses Wissen begehrt. In meiner Arroganz habe ich laut aus den Büchern vorgelesen, wobei ich mir nicht im Klaren darüber war, welche Mächte ich damit hervorrief …~ [BD39206]
 @39207 = ~So hat sich ein Mädchen von nicht einmal zehn Jahren in dieser Grube wiedergefunden, in diesem Käfig.~ [BD39207]
 @39208 = ~Und trotzdem seid Ihr entkommen. Ihr müsst entkommen sein.~
 @39209 = ~Wir machen alle mal Fehler.~
-@39210 = ~Dann habt ihr Erfahrung darin, eingesperrt zu sein. Gut. Es wird Euch nutzen, wenn wir zur Materiellen Ebene zurückkehren.~
+@39210 = ~Dann habt Ihr Erfahrung darin, eingesperrt zu sein. Gut. Es wird Euch nutzen, wenn wir zur Materiellen Ebene zurückkehren.~
 @39211 = ~Ich wurde freigelassen, ja. Aber der Preis … Er war zu hoch, als dass ich ihn ertragen konnte. Ich konnte es nicht, Onkel. Vergib mir, ich habe einfach … Ich konnte es nicht.~ [BD39211]
 @39212 = ~Aum hat sich selbst anstelle Euch an Belhifet geopfert.~
 @39213 = ~Ich beginne zu verstehen. Aun hat seine eigene Freiheit geopfert, um Eure wiederzuerlangen. Wir alle sollten einen solchen Onkel haben.~
@@ -4419,7 +4421,7 @@ Was ist es?~ [BD38743]
 @39238 = ~Böses, das aus rechtschaffenen Gründen getan wird, ist immer noch böse.~ [BD39238]
 @39239 = ~Ich habe ein paar solcher Onkel. Es ist eigentlich ziemlich grandios.~ [BD39239]
 @39240 = ~An Eurer Feststellung des Offensichtlichen ist wie immer nicht zu rütteln, <CHARNAME>.~ [BD39240]
-@39241 = ~Mehr als jemals zuvor will ich es herausfinden. In meiner Ignoranz habe ich keinen Freude wahrgenommen. Auch wenn das Leid, das ich ertragen habe, als ich noch überzeugt war, einen rechtschaffenen Weg zu gehen, nichts im Vergleich zu der Schuld ist, die ich jetzt auf mich nehmen muss.~ [BD39241]
+@39241 = ~Mehr, als ich jemals lernen wollte. In meiner Ignoranz habe ich keinen Freude wahrgenommen. Auch wenn das Leid, das ich ertragen habe, als ich noch überzeugt war, einen rechtschaffenen Weg zu gehen, nichts ist im Vergleich zu der Schuld, die ich jetzt auf mich nehmen muss.~ [BD39241]
 @39242 = ~Caelar, mein Kind, was ist mit dir passiert? Ich wollte dir das ersparen. Ich habe mich selbst freiwillig geopfert, sodass du diesen Ort niemals wiedersehen musstest.~ [BD39242]
 @39243 = ~Es geschah für Euch, Onkel. Es geschah immer für Euch. Ich habe alles geopfert, um Euch aus Belhifets Fängen zu befreien …~
 @39245 = ~Und ich habe mein Leben aufs Spiel gesetzt, dass du Toril ein weiteres Mal sehen kannst. Und das war es wert, Onkel. Das war es alles … wert …~ [BD39245]
@@ -4570,7 +4572,7 @@ Was ist es?~ [BD38743]
 @39403 = ~Bedenke deine Augen, Boo! Wir dürfen unseren Freund nicht in solch schändlicher Lage betrachten! Kein Weltraumhamster sollte eine solche Szene mitansehen müssen.~ [BD39403] ~Bedenke deine Augen, Boo! Wir dürfen unsere Freundin nicht in solch schändlicher Lage betrachten! Kein Weltraumhamster sollte eine solche Szene mitansehen müssen.~ [BD39403]
 @39404 = ~Erklärt mir, <CHARNAME>, habt Ihr Euren Verstand verloren oder habt Ihr gar keinen Verstand, den Ihr verlieren könntet, und ich habs nicht mitbekommen?~ [BD39404]
 @39405 = ~Ich kann es noch gar nicht richtig fassen, dennoch … sehe ich es mit meinen eigenen Augen. Werde ich hereingelegt? Ihr habt unschuldiges Blut vergossen, wie Verbrecher es tun, und dadurch wurde Ihr selbst einer.~ [BD39405] ~Ich kann es noch gar nicht richtig fassen, dennoch … sehe ich es mit meinen eigenen Augen. Werde ich hereingelegt? Ihr habt unschuldiges Blut vergossen, wie Verbrecherinnen es tun, und dadurch wurde Ihr selbst eine.~ [BD39405]
-@39406 = ~Ich sehe, ich war nicht der einzige, der das unaufhörliche Herumgeweine des Bauernmädchens nervtötend fand. Trotzdem bin ich froh, dass Ihr den tödlichen Schlag ausgeführt habt. Mein Bedarf an Gitterstäben ist gedeckt.~ [BD39406]
+@39406 = ~Ich sehe, ich war nicht der Einzige, der das unaufhörliche Herumgeweine des Bauernmädchens nervtötend fand. Trotzdem bin ich froh, dass Ihr den tödlichen Schlag ausgeführt habt. Mein Bedarf an Gitterstäben ist gedeckt.~ [BD39406]
 @39407 = ~Ich glaube, mir wird schlecht. Das passiert hier gerade nicht wirklich, oder? Ihr habt nicht … wirklich … und vor jedermanns Augen!~
 @39408 = ~Das war es, „Held“. Ende der Reise. Nun, fast das Ende. Natürlich wird es eine Verhandlung geben, aber Silberschild wird nicht ruhen, ehe Ihr Euren letzten Atemzug getan habt.~ ~Das war es, „Heldin“. Ende der Reise. Nun, fast das Ende. Natürlich wird es eine Verhandlung geben, aber Silberschild wird nicht ruhen, ehe Ihr Euren letzten Atemzug getan habt.~
 @39409 = ~Hört mich bitte an! Ich habe Skie Silberschild nicht getötet. Ich wurde fälschlicherweise beschuldigt.~
@@ -4600,7 +4602,7 @@ Was ist es?~ [BD38743]
 @39440 = ~Ich habe für Baldurs Tor gekämpft und gelitten. Ich bin für die Stadt öfter, als ich zählen kann, beinahe gestorben. Mir liegt etwas an ihr, aber mir liegt auch etwas an Gerechtigkeit.~
 @39441 = ~Ich wäre glücklicher, wenn ich meine Unschuld beteuern könnte, während ich irgendwo anders herumläge.~
 @39442 = ~Ihr wollt, dass ich mich in ein Schwert stürze? Wofür? Zum Gefallen derer, die mich betrogen haben?~
-@39443 = ~Vielleicht seid Ihr unschuldig. Vielleicht wurden die Augen aller, die Euch über Skies Leiche gebeugt gesehen haben, getäuscht. Es spielt keine Rolle. Die Stadt ist jetzt das einzige, was jetzt zählt. Mein Vater hat mich gelehrt, dass ein Held – ein wirklicher Held – bereit ist, sich selbst für ein größeres Wohl zu opfern. Sie nennen Euch den Helden von Baldurs Tor. Nun habt Ihr die Gelegenheit, Euch diesen Titel zu verdienen.~ ~Vielleicht seid Ihr unschuldig. Vielleicht wurden die Augen aller, die Euch über Skies Leiche gebeugt gesehen haben, getäuscht. Es spielt keine Rolle. Die Stadt ist jetzt das einzige, was jetzt zählt. Mein Vater hat mich gelehrt, dass eine Heldin – eine wirkliche Heldin – bereit ist, sich selbst für ein größeres Wohl zu opfern. Sie nennen Euch die Heldin von Baldurs Tor. Nun habt Ihr die Gelegenheit, Euch diesen Titel zu verdienen.~
+@39443 = ~Vielleicht seid Ihr unschuldig. Vielleicht wurden die Augen aller, die Euch über Skies Leiche gebeugt gesehen haben, getäuscht. Es spielt keine Rolle. Die Stadt ist jetzt das Einzige, was jetzt zählt. Mein Vater hat mich gelehrt, dass ein Held – ein wirklicher Held – bereit ist, sich selbst für ein größeres Wohl zu opfern. Sie nennen Euch den Helden von Baldurs Tor. Nun habt Ihr die Gelegenheit, Euch diesen Titel zu verdienen.~ ~Vielleicht seid Ihr unschuldig. Vielleicht wurden die Augen aller, die Euch über Skies Leiche gebeugt gesehen haben, getäuscht. Es spielt keine Rolle. Die Stadt ist jetzt das Einzige, was jetzt zählt. Mein Vater hat mich gelehrt, dass eine Heldin – eine wirkliche Heldin – bereit ist, sich selbst für ein größeres Wohl zu opfern. Sie nennen Euch die Heldin von Baldurs Tor. Nun habt Ihr die Gelegenheit, Euch diesen Titel zu verdienen.~
 @39444 = ~Mein Vater hat mir beigebracht, dass ein Held bereit ist, sich für das Allgemeinwohl zu opfern. Man nannte Euch den Helden von Baldurs Tor. Jetzt habt Ihr die Möglichkeit, Euch den Titel zu verdienen.~ ~Mein Vater hat mir beigebracht, dass eine Heldin bereit ist, sich für das Allgemeinwohl zu opfern. Man nannte Euch die Heldin von Baldurs Tor. Jetzt habt Ihr die Möglichkeit, Euch den Titel zu verdienen.~
 @39445 = ~Ihr versteht das nicht, oder? Ihr könnt nicht über den eigenen Tellerrand hinausschauen, sodass Ihr merkt, worum es hier wirklich geht. Es geht nicht um Euch. Es geht um Baldurs Tor. Die Stadt musste so viel ertragen in letzter Zeit – die Eisenkrise, Sarevok, den Kreuzzug … und jetzt das.~
 @39446 = ~Ich bin nicht hier, um über Imoen zu sprechen. Ich bin hier, um Euch zu bitten, diesen Wahnsinn zu beenden. Die Stadt musste in letzter Zeit viel ertragen – die Eisenkrise, Sarevok, den Kreuzzug … und jetzt das.~
@@ -4639,7 +4641,7 @@ Was ist es?~ [BD38743]
 @39512 = ~Was ist passiert? Was habt Ihr gesehen?~
 @39516 = ~Ihr kennt also die Wahrheit. Trotz meiner Bemühungen erinnert Ihr Euch. Sehr beeindruckend. Schade, dass es Euch nicht vor der Rechtsprechung der Großherzöge schützen wird.~
 @39518 = ~Die Wahrheit wird herauskommen. Vielleicht nicht heute oder morgen, vielleicht nicht solange ich lebe – sehr wahrscheinlich nicht solange ich lebe, wenn man bedenkt, wie kurz es möglicherweise sein wird. Aber eines Tages werdet Ihr für das bezahlen, was Ihr getan habt. Irgendwie.~
-@39519 = ~Ich werde einen Weg hier heraus finden. Und wenn ich das geschafft habe, werde ich Euch finden. Der Tag wird kommen, Teufel. Euer Ende ist näher, als Ihr glaubt.~
+@39519 = ~Ich werde einen Weg hier herausfinden. Und wenn ich das geschafft habe, werde ich Euch finden. Der Tag wird kommen, Teufel. Euer Ende ist näher, als Ihr glaubt.~
 @39521 = ~Ich hoffe, Ihr entkommt diesem Ort. Es gibt viel, das wir gemeinsam erreichen könnten. Lebt wohl.~
 @39525 = ~Ich sah Euch schreiend durch meine Hand sterben. Ich sah mich auf Eure Leiche herabblicken und lachen, denn meine Rache war vollbracht. Ihr hattet für Eure Verbrechen gegen mich bezahlt, bezahlt für den Mord an Skie mit Eurem eigenen elenden Leben.~
 @39526 = ~Sollte ich Eure Gerechtigkeit fürchten? Ich habe schon mir größere Freiheiten bei Wesen mit größerer Macht als der Euren genommen. Eure Worte sind nichts als die hohle Angeberei eines Verdammten.~
@@ -4788,7 +4790,7 @@ Was ist es?~ [BD38743]
 @39711 = ~Frohlocke, Boo! Unsere Freunde sind zu uns zurückgekehrt!~ [BD39711] ~Frohlocke, Boo! Unsere Freundinnen sind zu uns zurückgekehrt!~ [BD39711]
 @39712 = ~Aber die Leute sagen, dass einer unserer Freunde nichts Gutes im Schilde führt …~ [BD39712] ~Aber die Leute sagen, dass eine unserer Freundinnen nichts Gutes im Schilde führt …~ [BD39712]
 @39713 = ~Ich hätte niemals gedacht, Euch noch wiederzusehen, <CHARNAME>. Mit dem Wissen, was ich jetzt habe, hätte ich es auch nicht gewollt. Ihr habt Glück, eine so leidenschaftliche Unterstützerin wie Imoen zu haben.~ [BD39713]
-@39714 = ~Wäre sie es nicht gewesen … weder Minsk noch ich hätten uns dazu herabgelassen, nach Euch zu sehen, geschweige denn, Euch bei der Flucht vor der Gerechtigkeit zu helfen.~ [BD39714]
+@39714 = ~Wäre sie es nicht gewesen … weder Minsk noch ich hätten uns dazu herabgelassen, nach Euch zu sehen, geschweige denn Euch bei der Flucht vor der Gerechtigkeit zu helfen.~ [BD39714]
 @39715 = ~Also hat Imoens Mietling die Wahrheit gesagt. Ihr seid der Faust und Silberschilds Gerechtigkeit entkommen … für den Moment. Ich habe Gorion versprochen, auf Euch aufzupassen und Euch zu beschützen. Eure Taten lassen mich dieses Versprechen in Zweifel ziehen.~
 @39716 = ~D-Denkt nicht, dass ich begeistert wäre, hier zu sein, <CHARNAME>. Was ich tue, tue ich für Gorion und Imoen. Wenn Ihr Skie tatsächlich ermordet habt, werdet Ihr Euch dafür verantworten.~ [BD39716]
 @39717 = ~Könnten wir darüber vielleicht an einem … ähm … weit entfernten Ort reden?~ [BD39717]
@@ -4814,7 +4816,7 @@ Was ist es?~ [BD38743]
 @39742 = ~Frohlocke, Boo! Unsere Freunde sind zu uns zurückgekehrt!~ [BD39742] ~Frohlocke, Boo! Unsere Freundinnen sind zu uns zurückgekehrt!~ [BD39742]
 @39743 = ~Aber einer unserer Freunde war sehr, sehr böse …~ [BD39743] ~Aber eine unserer Freundinnen war sehr, sehr böse …~ [BD39743]
 @39744 = ~Ich hätte niemals gedacht, Euch noch wiederzusehen, <CHARNAME>. Mit dem Wissen, was ich jetzt habe, hätte ich es nicht gewollt. Ihr habt Glück, eine so leidenschaftliche Unterstützerin wie Imoen zu haben.~ [BD39744]
-@39745 = ~Wäre sie nicht gewesen … weder Minsk noch ich hätten uns dazu herabgelassen, nach Euch zu sehen, geschweige denn, Euch bei der Flucht vor der Gerechtigkeit zu helfen.~ [BD39745]
+@39745 = ~Wäre sie nicht gewesen … weder Minsk noch ich hätten uns dazu herabgelassen, nach Euch zu sehen, geschweige denn Euch bei der Flucht vor der Gerechtigkeit zu helfen.~ [BD39745]
 @39746 = ~Also hat Imoens Mietling die Wahrheit gesagt. Ihr seid der Faust und Silberschilds Gerechtigkeit entkommen, <CHARNAME> … für den Moment. Ich habe Gorion versprochen, auf Euch aufzupassen und Euch zu beschützen. Eure Taten lassen mich dieses Versprechen in Zweifel ziehen.~
 @39747 = ~D-Denkt nicht, dass ich begeistert wäre, hier zu sein, <CHARNAME>. Was ich tue, tue ich für Gorion und Imoen. Wenn Ihr Skie tatsächlich ermordet habt, werdet Ihr Euch dafür verantworten.~ [BD39747]
 @39748 = ~Können wir darüber an einem … ähm … weit entfernten Ort von hier reden? Bitte?~ [BD39748]
@@ -4900,7 +4902,7 @@ Was ist es?~ [BD38743]
 @39831 = ~Auf wessen Kosten soll das Spiel nun gehen, <CHARNAME>? Wessen Seele setzt Ihr ein, wenn nicht diese?~
 @39832 = ~Ich kann guten Gewissens nur für eine Seele sprechen, und das ist meine eigene.~
 @39833 = ~Keine Seelen, Teufel. Der Preis für den Gewinner soll das Leben, für den Verlierer vollkommene Vernichtung sein. Und die Entscheidung wird durch Kampf gefällt.~
-@39834 = ~Ha! Denkt Ihr, dass Thrix der Gottlose sich seine Klauen mit Eurem Blut besudeln würde? Nein, <CHARNAME>, wir werden diesen Tag nicht kämpfen. Nicht, wenn Thrix untergebene Teufel für ihn kämpfen können. Und bis Ihr mit ihnen durch seid, sollte Thrix’ Meister mit der Strahlenden Dame fertig sein.~ [BD39834]
+@39834 = ~Ha! Denkt Ihr, dass Thrix der Gottlose sich seine Klauen mit Eurem Blut besudeln würde? Nein, <CHARNAME>, wir werden diesen Tag nicht kämpfen. Nicht wenn Thrix untergebene Teufel für ihn kämpfen können. Und bis Ihr mit ihnen durch seid, sollte Thrix’ Meister mit der Strahlenden Dame fertig sein.~ [BD39834]
 @39835 = ~Und bis Ihr mit ihnen durch seid, sollte Thrix’ Meister mit der Strahlende Dame fertig sein.~
 @39836 = ~Alliterationen? Thrix dankt Euch, <CHARNAME>. Ihr habt dem Gottlosen eine Menge Ärger erspart.~
 @39837 = ~ZUERST wird Tiax alle töten, die es wagen, auf ihn herabzublicken.~
@@ -5202,7 +5204,7 @@ Was ist es?~ [BD38743]
 @40186 = ~Danke. Ich bin froh, dass ich helfen konnte.~
 @40187 = ~Das wird es für den Moment tun.~
 @40188 = ~Ich akzeptiere Eure Belohnung und Euren Dank. Nun muss ich mich verabschieden.~
-@40189 = ~Die einzige, was noch erbärmlicher ist als Euer Verrat, sind Eure Lügen.~
+@40189 = ~Die Einzige, was noch erbärmlicher ist als Euer Verrat, sind Eure Lügen.~
 @40190 = ~Mögen Eure Reisen zügig vonstatten gehen.~
 @40191 = ~Ihr seid ein Feigling. Wie ich sehe, haben wir unser Vertrauen in einen unwürdigen Vertreter gesetzt. Gebt die verzauberte Saat zurück und verschwindet von diesem Ort.~
 @40192 = ~Ich denke nicht. Ich könnte eine Menge Geld dafür bekommen.~
@@ -5253,7 +5255,7 @@ Was ist es?~ [BD38743]
 @40248 = ~Erklärt Euch, Gnom.~
 @40249 = ~Ich denke, er meint Sahuagin. Geschuppte, menschenähnliche Kreaturen, die im Wasser leben.~
 @40250 = ~Der Gnom spricht von Sahuagin, eine boshafte, wasserbewohnende Rasse. (Obgleich nicht so boshaft wie ein von Schwachköpfen umgebener Roter Magier.)~
-@40251 = ~Bösartige Kreaturen mit schuppigen Häuten und scharfen Zähnen. Rennen mit einem Speer auf Euch zu, sobald sie Euch sehen. Sie haben eine Höhle eingenommen und blockieren unseren Weg zur Burg.~
+@40251 = ~Bösartige Kreaturen mit schuppigen Häuten und scharfen Zähnen. Rennen mit einem Speer auf einen zu, sobald sie jemanden erblicken. Sie haben eine Höhle eingenommen und blockieren unseren Weg zur Burg.~
 @40252 = ~Vielleicht kann ich mit diesen Kreaturen sprechen und sie davon überzeugen, die Passage für Nachschub freizugeben.~
 @40253 = ~Die Anzahl von Wesen, die mit gezogenen Waffen auf mich zurennen, ist erstaunlich niedrig. Soll ich mich für Euch mit ihnen beschäftigen?~
 @40254 = ~Ein paar Fischmänner halten Eure Unternehmungen auf? Caelar wird nicht erfreut sein. Ihr braucht Hilfe, Ladel. Ich kann diese Dinger für Euch töten – für einen gewissen Preis.~
@@ -5327,7 +5329,7 @@ Was ist es?~ [BD38743]
 @40340 = ~Wenn ich etwas finde, das Euch helfen könnte, kehre ich zurück. Die Bezahlung können wir dann besprechen.~
 @40341 = ~Ich habe ihn getroffen, Ferrusk ist sein Name. Ich habe einen Heiltrank bei mir, den ich in seinen Gemächern gefunden habe. Vielleicht kann er Euch helfen?~
 @40342 = ~Bitte … helft uns …~
-@40343 = ~Uhhhh … Ich fühle mich krank.~
+@40343 = ~Uhhhh… Ich fühle mich krank.~
 @40344 = ~Hab nicht mehr viel Zeit … Hätte nie gedacht, dass es … so endet …~
 @40345 = ~Naaa gut, ich spiele mit. Was ist nötig, damit ich Euch „rette“? Geld? Oder irgendein Artefakt?~
 @40346 = ~Ihr seid zurückgekommen, aber es ist zu spät.~
@@ -5378,7 +5380,7 @@ Ich bin mit einem Heiltrank zu den kranken Kreuzzüglern zurückgekehrt, aber si
 @40395 = ~Verdammt seid Ihr! Mögen Euch und alle, die Euch nahestehen, die Pocken ereilen! Erwartet meinen Geist, Fremder – im Tode werde ich Euch den Rest Eurer Lebzeit verfolgen!~ ~Verdammt seid Ihr! Mögen Euch und alle, die Euch nahestehen, die Pocken ereilen! Erwartet meinen Geist, Fremde – im Tode werde ich Euch den Rest Eurer Lebzeit verfolgen!~
 @40396 = ~Wie ich sagte, kann ich eine Belohnung organisieren, wenn wir zurück im Lager sind.~
 @40397 = ~Ich werde Euch beim Wort nehmen. Hier, trinkt das. Wenn Ihr Euch kräftiger fühlt, gebt dem Rest Eurer Soldaten auch etwas.~
-@40398 = ~Ich werde Euch diesen Trank nicht für das wage Versprechen einer Belohnung geben. Betet zu Eurer Strahlenden Dame, Kreuzzügler … Sie ist die einzige, die Euch jetzt noch helfen wird. Ich für meinen Teil werde jemanden finden, der gewillt und in der Lage ist, für solch ein Elixier anständig zu bezahlen.~
+@40398 = ~Ich werde Euch diesen Trank nicht für das wage Versprechen einer Belohnung geben. Betet zu Eurer Strahlenden Dame, Kreuzzügler … Sie ist die Einzige, die Euch jetzt noch helfen wird. Ich für meinen Teil werde jemanden finden, der gewillt und in der Lage ist, für solch ein Elixier anständig zu bezahlen.~
 @40399 = ~Gut. Gutes Essen …~
 @40401 = ~Gutes Essen? Das sind Kartoffeln und Zwiebeln, und die sind noch nicht mal gekocht.~
 @40403 = ~Aaaah, Kreuzzügler!~ ~Aaaah, Kreuzzüglerinnen!~
@@ -5533,7 +5535,7 @@ Ich bin mit einem Heiltrank zu den kranken Kreuzzüglern zurückgekehrt, aber si
 @40628 = ~Ich habe meine Meinung geändert. Geht aus meinem Weg oder ich werde noch mehr ändern. Euren Körper in einen blutigen Fleck an dieser Höhlenwand, zum Beispiel.~
 @40629 = ~Er war ein Gott?~
 @40630 = ~Nein, war er nicht. Aber er strebte danach, einer zu werden. Um das zu erreichen, saß er in den Schatten, schmiedete Pläne und manipulierte die Welt.~
-@40631 = ~Er war kein Gott, aber nicht, weil er es nicht versucht hätte. Sein Ziel war es, den Platz einzunehmen, von dem er glaubte, er sei rechtmäßig sein – als der Gott des Mordes.~
+@40631 = ~Er war kein Gott, aber nicht weil er es nicht versucht hätte. Sein Ziel war es, den Platz einzunehmen, von dem er glaubte, er sei rechtmäßig sein – als der Gott des Mordes.~
 @40632 = ~Er war der Sohn eines toten Gottes. Wie sein Vater starb auch er.~
 @40633 = ~Uuh! Hatte er … hatte er Erfolg?~
 @40634 = ~Beinahe. Es war gerade mal seine heldenhafte Halbschwester, die ihn davon abhielt, seine finsteren Pläne zu erreichen.~
@@ -5552,7 +5554,7 @@ Ich bin mit einem Heiltrank zu den kranken Kreuzzüglern zurückgekehrt, aber si
 @40648 = ~Wer war es? WER WAR ES?~
 @40649 = ~Es war Sarevok, der an diesem Tag starb. Seine Pläne und Intrigen waren vergebens, als er auf die Macht von <CHARNAME> traf. Aber <CHARNAME> blieb nicht unbeschadet zurück. Bis zu diesem Tag träumt er immer noch Träume aus Blut, Dunkelheit und Furcht. Die Schreie jener, die er und Sarevok getötet haben, klingen noch immer in seinen Ohren.~ ~Es war Sarevok, der an diesem Tag starb. Seine Pläne und Intrigen waren vergebens, als er auf die Macht von <CHARNAME> traf. Aber <CHARNAME> blieb nicht unbeschadet zurück. Bis zu diesem Tag träumt sie immer noch Träume aus Blut, Dunkelheit und Furcht. Die Schreie jener, die sie und Sarevok getötet haben, klingen noch immer in ihren Ohren.~
 @40650 = ~Ich gebe Euch einen Hinweis: Derjenige, der starb, war nicht ich.~
-@40652 = ~Ähhh … was?~
+@40652 = ~Ähhh… was?~
 @40653 = ~Oh, das muss schlimm für ihn sein.~ ~Oh, das muss schlimm für sie sein.~
 @40654 = ~Ist es. Und das war die Geschichte von mir und meinem Halbbruder Sarevok.~
 @40655 = ~Nun … <PRO_HESHE> gewöhnt sich so langsam daran. Ob das eine gute oder schlechte Sache ist, kann ich nicht sagen.~
@@ -6912,7 +6914,7 @@ Gewicht: 10~
 @42265 = ~Vier Rote Magier? Ich kann diesen einen schon kaum ertragen.~ [BD42265]
 @42266 = ~Ihr habt immer noch mehr Geduld mit ihm als ich.~
 @42267 = ~Ich kenne diesen Magier kaum, aber selbst ich weiß es besser, als so etwas anzunehmen.~ [BD42267]
-@42268 = ~Ich glaube nicht, dass Rachegelüste diesen Roten Magier antreiben. Nicht, wenn es zu Lasten seines eigenen Überlebens geht.~ [BD42268]
+@42268 = ~Ich glaube nicht, dass Rachegelüste diesen Roten Magier antreiben. Nicht wenn es zu Lasten seines eigenen Überlebens geht.~ [BD42268]
 @42269 = ~Ich kann kaum glauben, dass unser Freund überhaupt wohin gerannt ist. Ein strammes Gehen oder ein leichter Trab vielleicht.~ [BD42269]
 @42270 = ~Ihr ladet diese Schlange dazu ein, sich uns anzuschließen, <CHARNAME>? Seid Ihr von Sinnen?~ [BD42270]
 @42271 = ~Ganz im Gegenteil. Die Klugen versuchen stets, die Gunst der Mächtigen zu erringen.~ [BD42271]
@@ -7380,6 +7382,7 @@ Gewicht: 10~
 @42857 = ~Ihr Eure Stärke bewiesen haben, aber wenn Ihr nicht versprechen, Schluck und die anderen zu befreien, ich Euch töten auf der Stelle.~
 @42858 = ~Gut, ich finde ihn. Wenn ich Schluck befreie, kann ich mich dann darauf verlassen, dass Eure Leute mir im Kampf gegen den Kreuzzug beistehen?~
 @42859 = ~Ich scheine keine andere Wahl zu haben. Wenn ich das für Euch tun soll, müsst Ihr mir dabei helfen, den Kreuzzug zu bekämpfen.~
+@42860 = ~Nicht wenn ich Euch zuerst töte.~
 @42861 = ~Ihr Schluck beleidigen? Das zu viel sein! Murs Euch zerquetschen, Euch wie eine Zecke zerquetschen!~
 @42862 = ~Nach Westen nach dem Lager gehen und auf dem Weg bleiben. Südwesten das Gebiet der Dunklen Druiden sein. Ihr da nicht hingehen.~
 @42863 = ~Wenn der Weg abbiegen, Ihr nach Norden gehen. Dann Ihr nehmen die Tunnel, die unter die Burg führen.~
@@ -7403,9 +7406,9 @@ Gewicht: 10~
 @42887 = ~Betrachtet die Dinge aus ihrer Perspektive. Ihr habt die Kreuzzügler alleine angegriffen, und das nachdem sie Euch gebeten hat, es nicht zu tun. Euer Gasthaus wurde deshalb niedergebrannt, und Ihr hättet dabei leicht getötet werden können. Und Ihr habt Kinder.~
 @42888 = ~Vielleicht habt Ihr recht. Das ist nun nicht mehr wichtig. Ich habe alles verloren. Meine Familie. Mein Gasthaus. Selbst meinen Umhang und mein Schild, den Spiegel …~
 @42889 = ~Ich werde hier sein und in den Ruinen meiner Träume sitzen.~
-@42890 = ~Ich werd Euch meine Geschichte erzählen, wenn das bedeutet, dass Ihr danach geht. Eine Meute famoser Kreuzzügler hat sich betrunken und dann randaliert. Ich hatte beschlossen sie hinauszuwerfen. Und SIE haben beschlossen, mein Gasthaus in ein Flammenmeer zu verwandeln.~
+@42890 = ~Ich werd Euch meine Geschichte erzählen, wenn das bedeutet, dass Ihr danach geht. Eine Meute famoser Kreuzzügler hat sich betrunken und dann randaliert. Ich habe beschlossen sie hinauszuwerfen. Und SIE haben beschlossen, mein Gasthaus in ein Flammenmeer zu verwandeln.~
 @42892 = ~Ich mag Wein genauso wie jeder andere <PRO_RACE>, aber ich habe beim Trinken nie einen Ort in Brand gesetzt.~
-@42894 = ~Schließlich schienen sie gehen zu wollen, aber als ich nach einer fairen Entschädigung gefragt habe, lachten sie mir nur ins Gesicht. Ich war einst bei der Stadtwache, daher wollte ich mir das nicht gefallen lassen. Meine Frau schrie, dass ich aufhören solle, aber ich riss den Erstbesten von seinen Füßen.~
+@42894 = ~Schließlich schienen sie gehen zu wollen, aber als ich nach einer angemessenen Entschädigung gefragt habe, lachten sie mir nur ins Gesicht. Ich war einst bei der Stadtwache, daher wollte ich mir das nicht gefallen lassen. Meine Frau schrie, dass ich aufhören solle, aber ich riss den Erstbesten von seinen Füßen.~
 @42895 = ~Ich war einst bei der Stadtwache, daher griff ich sie an. Meine Frau schrie, dass ich aufhören solle, aber ich riss den Erstbesten von seinen Füßen.~
 @42896 = ~Viel Schaden konnte ich leider nicht anrichten, bevor sie mich außer Gefecht setzten. Ich wachte auf der Straße auf. Ich fand das Tafelsilber in genau diesem Zustand vor. Meine Frau war … fort.~
 @42900 = ~Was? Nein, sie war nicht tot, sie war FORT. Sie hat mir eine Nachricht hinterlassen, dass sie nach Baldurs Tor gegangen ist, um bei ihrer abscheulichen Mutter zu wohnen. Die Kinder hat sie mitgenommen.~
@@ -7515,7 +7518,7 @@ Gewicht: 10~
 @43019 = ~Ich bins, <CHARNAME>.~
 @43020 = ~Buh! Ich will Euch Euer Blut aussaugen!~
 @43021 = ~Das ist nicht witzig.~
-@43022 = ~Hehehe … ein bisschen schon.~
+@43022 = ~Hehehe… ein bisschen schon.~
 @43023 = ~Es noch nicht Nacht. Kommt wieder, wenn es dunkel ist.~
 @43024 = ~Ihr kommt genau richtig. Seht, da in den Bäumen!~
 @43025 = ~Ah, Jäger. Dieses Mal sogar mehr.~
@@ -7673,6 +7676,7 @@ Gewicht: 10~
 @43199 = ~Lasst mich raten, sie war sehr schön und Ihr wart sehr arm?~
 @43201 = ~Fahrt fort.~
 @43202 = ~Eine bekannte Geschichte, oder, Voghiln?~
+@43203 = ~Ich mag ein oder zwei Mal in einer ähnlichen Lage gewesen sein. Wer kann einem hübschen Dorfmädchen schon widerstehen?~
 @43204 = ~Karnass vereinbarte, dass Carline den mächtigen Magier Artipheon heiraten sollte. Einen üblen, grausamen und niederträchtigen Mann mit dem unheilvollen Blick einer Spinne.~
 @43205 = ~Warum wollte Karnass solch einen Mann seine Tochter heiraten lassen?~
 @43207 = ~Fahrt fort.~
@@ -7865,7 +7869,7 @@ Gewicht: 10~
 @43426 = ~Dieser Angriff ist noch nicht vorüber. Der Stein sendet ein Feld negativer Energie aus, das die Stärke aller ihn umgebenen Personen abzieht.~
 @43427 = ~Die Wahrheit ist, dass ich den Schild vermutlich eh nicht länger hätte aufrechterhalten können. Je länger dieses Chaos hier andauert, desto schwächer werde ich.~
 @43428 = ~Muss etwas wegen des gigantischen, glühenden Steins getan werden?~
-@43429 = ~Ich sehe keinen Vorteil darin, hier auf den nächsten Angriff des Kreuzzugs zu warten. Ich werden jetzt gehen.~
+@43429 = ~Ich sehe keinen Vorteil darin, hier auf den nächsten Angriff des Kreuzzugs zu warten. Ich werde jetzt gehen.~
 @43430 = ~Mir wurde gesagt, dass ich Euch aufsuchen soll. Ich hätte über die Kritikalität Eurer Arbeit vorab informiert werden sollen.~
 @43431 = ~Die schleichende Dunkelheit
 
@@ -8148,6 +8152,7 @@ Ich bin im Kreuzzug-Lager auf den Roten Magier Vichand getroffen. Edwin sehnt si
 @43739 = ~Ach, wirklich? Nun, lasst sie kommen. Ich stelle mich gerne jedem Kreuzzügler entgegen, der mir über den Weg läuft.~
 @43740 = ~Das würde ich auch tun, aber wir wissen nicht, wer auf Euch angesetzt ist – Caelar hat einen Spion innerhalb unserer Mauern.~
 @43741 = ~Wir sind vom gleichen Blut. Ich teile Eure Gefühle. Aber es geht hier nicht um einen Kampf, es geht um Mord. Wenn Ihr nicht tut, was ich Euch sage, werdet Ihr sterben.~
+@43743 = ~Ich teile Eure Meinung, aber ich bezweifle, dass ein Spion anständig mit Euch kämpft.~
 @43745 = ~Was sollte ich sonst tun?~
 @43746 = ~Dem Spion wurde aufgetragen, die Schmiede zu zerstören und Euch zu beseitigen. Sagt allen, dass Ihr Euch schlafen legt und versteckt Euch in Eurem Zimmer. Ich habe einen Unsichtbarkeitstrank. Ich warte hier auf den Spion und schlage dann zu.~
 @43747 = ~Dem Spion wurde aufgetragen, die Schmiede zu zerstören und Euch zu beseitigen. Sagt allen, dass Ihr Euch schlafen legt und versteckt Euch in Eurem Zimmer. Ich lege mich auf die Lauer und beobachte die Schmiede. Wenn der Spion zuschlägt, schlage auch ich zu.~
@@ -8899,7 +8904,7 @@ Plötzlich endet das Scharren. Man hört, wie ein Schlüssel das Schloss öffnet
 @44631 = ~Ich wünschte, ich könnte für immer bleiben und in Eure Augen blicken. Mein Herz schmerzt allein bei dem Gedanken daran, Euch verlassen zu müssen.~
 @44632 = ~Ich habe solch schönen Worte schon lange nicht mehr gehört. Ich wünschte, Ihr würdet für immer bleiben …~
 @44633 = ~Vielleicht kann ich Euch meine Worte für immer hinterlassen. Die Halskette, die Ihr tragt – kann ich sie ausleihen? Ich werde für Euch ein Liebesgedicht eingravieren lassen.~
-@44634 = ~Nehmt es, Schätzchen. Bringt es mit Worten der Liebe darauf zurück.~
+@44634 = ~Nehmt sie, Schätzchen. Bringt sie mit Worten der Liebe darauf zurück.~
 @44635 = ~Ihr wieder? Ihr seid sowohl ungebildet als auch einfältig. Verlasst sofort mein Zimmer!~
 @44636 = ~Entschuldigt, es war ein Versehen.~
 @44637 = ~Und Ihr habt immer noch nicht gelernt, wie man eine Wache aufstellt. An Eurer Stelle würde ich mich darum kümmern.~
@@ -8993,7 +8998,7 @@ Plötzlich endet das Scharren. Man hört, wie ein Schlüssel das Schloss öffnet
 @44750 = ~Ich habe eine andere Frage.~
 @44751 = ~Ich muss los. Machts gut.~
 @44752 = ~Die Brückenfeste ist eine Siedlung um die Eberfellbrücke herum. Die Brücke überquert den Schlängelnden Fluss zwischen Scornubel und Tiefwasser.~
-@44753 = ~Jawohl, es ist eine Niederlassung neben der Eberfellbrücke. Während der Zeit der Sorgen haben dort Cyric und Bhaal gegeneinander gekämpft. Das Wasser westlich der Brückenfeste wurde dadurch verdorben und ist von dem Tag an zu giftig, um getrunken zu werden.~
+@44753 = ~Jawohl, es ist eine Niederlassung neben der Eberfellbrücke. Während der Zeit der Sorgen haben dort Cyric und Bhaal gegeneinander gekämpft. Das Wasser westlich der Brückenfeste wurde dadurch verdorben und war von dem Tag an zu giftig, um getrunken zu werden.~
 @44754 = ~Ihr habt von Burg Drachenspeer gesprochen?~
 @44755 = ~Ich wollte Euch noch etwas anderes fragen …~
 @44756 = ~Ich muss los. Machts gut.~
@@ -9205,7 +9210,7 @@ Plötzlich endet das Scharren. Man hört, wie ein Schlüssel das Schloss öffnet
 @44990 = ~Weiter.~
 @44991 = ~Er hatte die Idee und roch sich am Zeh, und sein Teint wechselte von hellblau zu grün.~
 @44992 = ~Ein schreckliches Gedicht. Ich wurde noch nie zuvor im Leben derart beleidigt. Selbst die Betonung des Wortes Dschinn war falsch.~
-@44993 = ~Entschuldigt bitte, aber es ist das einzige, das ich kenne.~
+@44993 = ~Entschuldigt bitte, aber es ist das Einzige, das ich kenne.~
 @44994 = ~Was ist los? Vertragt Ihr keinen Spaß?~
 @44995 = ~Ihr habt bekommen, worum Ihr mich gebeten habt.~
 @44996 = ~Hier, nehmt diese Armschienen als Entlohnung für Euer Gedicht. Die passen zu einem Scherzbold wie Euch.~
@@ -9453,7 +9458,9 @@ EIGENSCHAFTEN:
 
 Bei einem kritischen Treffer werden Elementare und Mephite auf ihre Heimatebene gebannt.
 
-RK-Bonus: –2 gg. Elementare und Mephite
+RK-Bonus:
+  –2 gg. Elementare
+  –2 gg. Mephite
 
 ETW0-Bonus:
   –1
@@ -9841,11 +9848,11 @@ Irina, eine Halblingsangestellte in der Taverne Elfgesang, hat von mir verlangt,
 Ich bin dafür belohnt worden, dass ich einen Rubinweinersatz besorgt habe.
 
 Irina, eine Halblingsangestellte in der Taverne Elfgesang, hat all ihren Rubinwein ausverkauft. Ich konnte ihr einen Ersatz besorgen und sie hat mich für den Aufwand belohnt.~
-@45478 = ~Der Wein in diesen Eichenfässern hat eine dunkelviolette Farbe.~
-@45479 = ~Diese staubigen Eichenfässer geben einen starken Traubengeruch von sich.~
-@45480 = ~Diese staubigen Eichenfässer geben einen scharfen, würzigen Geruch von sich.~
-@45481 = ~Diese staubigen Eichenfässer enthalten eine fruchtige, angenehm duftende Flüssigkeit.~
-@45482 = ~Diese staubigen Eichenfässer enthalten eine dunkelrote, hochkonzentrierte Flüssigkeit.~
+@45478 = ~(Der Wein in diesen Eichenfässern hat eine dunkelviolette Farbe.)~
+@45479 = ~(Diese staubigen Eichenfässer geben einen starken Traubengeruch von sich.)~
+@45480 = ~(Diese staubigen Eichenfässer geben einen scharfen, würzigen Geruch von sich.)~
+@45481 = ~(Diese staubigen Eichenfässer enthalten eine fruchtige, angenehm duftende Flüssigkeit.)~
+@45482 = ~(Diese staubigen Eichenfässer enthalten eine dunkelrote, hochkonzentrierte Flüssigkeit.)~
 @45484 = ~Kampfkrug~
 @45485 = ~Ein Eichenfass voll mit Wein.
 
@@ -10555,7 +10562,7 @@ Gewicht: 2~
 @46196 = ~Das ist nicht Imoen, das ist ein Doppelgänger!~
 @46197 = ~Dann lasst uns gehen.~
 @46198 = ~Ihr hättet mir niemals den Rücken zukehren sollen, Narr!~ ~Ihr hättet mir niemals den Rücken zukehren sollen, Närrin!~
-@46199 = ~Und noch Doppelgänger. Bin ich der einzige, der diese Dinger nicht leiden kann?~
+@46199 = ~Und noch Doppelgänger. Bin ich der Einzige, der diese Dinger nicht leiden kann?~
 @46200 = ~Fertig?~
 @46201 = ~Imoen? Was tut Ihr hier? Ihr solltet bei der Faust seid, und sicherlich nicht hier allein bei dieser Verbrecherin.~
 @46202 = ~Korlasz, Ihr hattet zugestimmt, Euch der Flammenden Faust zu ergeben. Ist das die Art, auf die Ihr Eure Versprechen einhalten wollt?~
@@ -10673,6 +10680,7 @@ Gewicht: 2~
 @46396 = ~Einen feinen Wein im großen Glas.~
 @46397 = ~Dann einen schönen Tag.~
 @46398 = ~Allmählich sammelt sich der Kreuzzug oben im Norden. Sie haben Bewohner von Dörfern zwangsverpflichtet, die sie auf ihrer Reise passieren.~
+@46399 = ~Ich habe gehört, der Kreuzzug hat es bis zur Eberfellbrücke geschafft. Dort haben Bhaal und Cyric gekämpft, wisst Ihr?~
 @46401 = ~Man sagt, es gebe eine geheime Tür im Hauptquartier der Flammenden Faust. Führt anscheinend in die Kanalisation.~
 @46402 = ~Ich habe gehört, die Tochter von Herzog Entar soll alle ganz schön auf Trab halten.~
 @46403 = ~Einen guten Tag Euch. Kann ich Euch etwas aus der Bar bringen?~
@@ -10801,7 +10809,7 @@ Gewicht: 2~
 @46584 = ~Ich habe weder einen Unsichtbarkeitstrank noch einen Stein von Elnath, also ist das sowieso nur eine akademische Frage. Aber egal.~
 @46589 = ~Könnt Ihr uns irgendetwas darüber erzählen, was hinter diesen Mauern vor sich geht?~
 @46590 = ~Caelars Kreuzzug hinterlässt Chaos an der ganzen Schwertküste. Die Küstenwegquerung ist zerstört. Mache befürchten, dass sie das Gleiche mit der Eberfellbrücke tun wird.~
-@46591 = ~Nur, dass Ihr im Inneren besser dran seid als draußen, es sei denn, Ihr wollt der Strahlenden Dame die Treue schwören.~
+@46591 = ~Nur dass Ihr im Inneren besser dran seid als draußen, es sei denn, Ihr wollt der Strahlenden Dame die Treue schwören.~
 @46592 = ~Herzlich wenig.~
 @46593 = ~Ich schere mich wenig um politische Angelegenheiten.~
 @46594 = ~Wir werden uns Mühe geben, das zu tun.~
@@ -10825,7 +10833,7 @@ Gewicht: 2~
 @46622 = ~Ihr seid also Alchemisten, ja? Voghiln weiß, wie Ihr die Schuld vielleicht begleichen könntet. Habt Ihr je von einem Gebräu gehört, das sich „Luskans Verderben“ nennt?~
 @46623 = ~Könnt Ihr denn an nichts anderes denken als an das, was Ihr als Nächstes trinken werdet?~
 @46625 = ~Was ich kann, Ihr fetter Wael, ist, Euch einen Dolch in den Rücken zu rammen. Denkt darüber mal nach.~
-@46626 = ~In <PRO_HIMHER>er Schuld? Aber <PRO_HESHE> hat nichts getan, zumindest nichts, was ich sehen kann. Bei den Göttern, die Mauern, ich kann spüren, wie sie immer näher kommen. Das ist keine Festung, das ist ein Grab!~
+@46626 = ~In <PRO_HIMHER>er Schuld? Aber <PRO_HESHE> hat nichts getan, zumindest nichts, was ich sehen kann. Bei den Göttern, die Mauern, ich kann spüren, wie sie immer näherkommen. Das ist keine Festung, das ist ein Grab!~
 @46627 = ~Unser aller Leben in den dürren Händen dieses tattrigen Dummkopfes … Wir sind wahrlich verloren. Na fein, was in den Höllen werden wir nun tun?~
 @46628 = ~Ich habe nicht einen Augenblick in fünf Nächten geschlafen. Der Kreuzzug wird uns gefangen nehmen und töten – oder Schlimmeres. Wir sind verloren. Verloren!~
 @46629 = ~Unser Schicksal ist besiegelt.~
@@ -11125,7 +11133,7 @@ Gewicht: 2~
 @47144 = ~Ein genaues Auge. Wenn die Lager sich leeren, wenden sie sich vielleicht … alternativen Nahrungsquellen zu.~ [BD47144]
 @47153 = ~Ich bin eine ganz anständige Person, aber ein Heiliger bin ich nicht. Zu so einem Angebot sage ich nicht nein.~
 @47158 = ~Also sind wir hier fertig? Gut, gehen wir.~
-@47160 = ~Hier, nehmt es, nehmt alles. Frechdachs ist das einzige, was zählt.~
+@47160 = ~Hier, nehmt es, nehmt alles. Frechdachs ist das Einzige, was zählt.~
 @47166 = ~Wenn ich mehr zu geben hätte, würde ich es tun, ohne zu zögern. Aber Ihr habt alles, was ich einmal besessen habe – alles, bis auf das, was am meisten zählt. Also danke ich Euch, trotz allem. Danke. Lebt wohl.~
 @47169 = ~Frechdachs ist ein Tier – ein niedliches, aber trotzdem ein Tier. Und doch sorgt Ihr Euch sehr um ihn. Sendarin und ihr Sohn sorgen sich ebenso sehr um ihre Pferde. Ohne Eure Hilfe werden diese Pferde sterben.~
 @47170 = ~Vielleicht würde eine Spende an die Kirche Eure Meinung ändern? Sagen wir fünfzig Gold?~
@@ -11460,6 +11468,7 @@ Gewicht: 6~
 @47502 = ~Das ist eine haarige Angelegenheit, so viel ist sicher. Vielleicht kann ich helfen. Lasst mich einzeln mit ihnen reden und wir werden sehen, ob ich die Wahrheit herausfinden kann.~
 @47503 = ~Eine Eurer Soldatinnen beschuldigt einen anderen des Verrats. Lasst sie es austragen, wie Soldaten es tun – durch einen gerichtlichen Zweikampf.~
 @47504 = ~Eine geschmacklose Praxis, aber vielleicht die effizienteste Möglichkeit, die uns zur Verfügung steht. So soll es sein. Valis, Corinth, regelt die Angelegenheit!~
+@47506 = ~Auf diesem Wege scheine ich am ehesten einen gerechten Prozess zu bekommen. Ich habe keine Einwände.~
 @47508 = ~Ich bin froh, dass ich mich nicht mit diesem Unsinn herumschlagen muss. Redet mit Valis und Corinth und ihren Kameraden im Lager. Ravok, Delton und Damarr haben alle eine Meinung geäußert. Sobald Ihr Beweise gesammelt habt, lasst mich Eure Schlussfolgerungen wissen.~ [BD47508]
 @47509 = ~Habt Ihr eine Idee, wie ich das regeln soll?~
 @47510 = ~Das ist eine haarige Angelegenheit, so viel ist sicher. Vielleicht kann ich helfen. Lasst mich einzeln mit ihnen reden und herausfinden, ob ich die Wahrheit feststellen kann.~
@@ -12570,7 +12579,7 @@ Gewicht: 5~
 @48838 = ~Ich werde jeden Eurer Vasallen töten! Aber nicht, bevor ich Euch getötet habe!~
 @48839 = ~Und ich dachte, ich sei eine Halsabschneiderin. Na schön, unsere Beute ist unter ein paar Felsen versteckt, in den Wäldern nahe der Untergrundhöhlen. Die Steine befinden sich direkt östlich des Höhleneingangs, wo alle die Kreuzzügler kampieren.~
 @48840 = ~Sehr freundlich. Nun geht Eures Weges.~
-@48841 = ~Ich wäre weitaus besser dabei gewesen, Eure Gilde zu organisieren. Nur, dass Ihr es wisst. Haut ab!~
+@48841 = ~Ich wäre weitaus besser dabei gewesen, Eure Gilde zu organisieren. Nur dass Ihr es wisst. Haut ab!~
 @48842 = ~Vielen Dank für die Informationen. Ich werde sie gut zu verwenden wissen, nachdem Ihr tot seid.~
 @48843 = ~In Ordnung, in Ordnung. Ich hatte gedacht, wir würden unsere Aktivitäten einigermaßen unauffällig erledigen. Aber es war wohl nicht unauffällig genug, scheint es. Ich werde meine Leute auf der Seite des Bündnisses erscheinen lassen, wenn der Kampf losgeht. Reicht das?~
 @48845 = ~Aufhören! Ich ergebe mich!~
@@ -12805,7 +12814,7 @@ Gewicht: 5~
 @49178 = ~Bin schon dabei.~
 @49179 = ~Wenn Ihr es zähmen wollt, dann geht selbst hin und tut es.~
 @49180 = ~Es wird nachgeben – oder sterben.~
-@49181 = ~Seht Ihr diese Insignien? Sie bedeuten, dass ich höhergestellt bin als Ihr. Geht da hin oder ich schwöre bei Shevarash, dass das Konsequenzen haben wird!~
+@49181 = ~Seht Ihr diese Abzeichen? Sie bedeuten, dass ich höhergestellt bin als Ihr. Geht da hin oder ich schwöre bei Shevarash, dass das Konsequenzen haben wird!~
 @49182 = ~Ich mag wie ein einfacher Rekrut aussehen, aber tatsächlich bin ich auf Anweisung Caelars unterwegs, um inkognito die Truppen zu prüfen und ihre Moral zu bewerten.~ ~Ich mag wie eine einfache Rekrutin aussehen, aber tatsächlich bin ich auf Anweisung Caelars unterwegs, um inkognito die Truppen zu prüfen und ihre Moral zu bewerten.~
 @49184 = ~Ähm, habt Ihr Euch das Ding mal angeschaut? Ich werde mit Sicherheit nicht in seine Nähe gehen!~
 @49185 = ~Ihr benehmt Euch daneben, Rekrut. Befehlsverweigerung wird unverzüglich bestraft!~ ~Ihr benehmt Euch daneben, Rekrutin. Befehlsverweigerung wird unverzüglich bestraft!~
@@ -13110,7 +13119,7 @@ Ich habe mit Wynan Hess, dem obersten Zauberer der Brückenfeste, gesprochen. Un
 @49462 = ~Eure Existenz endet hier, Sterblicher!~ [vampm06] ~Eure Existenz endet hier, Sterbliche!~ [vampm06]
 @49463 = ~Aaaaah, ein Sterblicher.~ [vampm02] ~Aaaaah, eine Sterbliche.~ [vampm02]
 @49466 = ~Arkane Schriftrolle des Wirkungsvollen Verderbens~
-@49467 = ~Die Oberfläche dieses Pergaments zieren aufwändige kalligrafische Zeichen, die von einer behutsamen Hand geschrieben wurden. Die Worte beschreiben einen Zauber, der von Vichand entworfen wurde, einem Roten Magier von Tay. Er hat es ihm ermöglicht, bestimmte Ausgangsmaterialien, wie z. B. Stein, mit krankheitshervorrufender negativer Energie zu durchsetzen. Der Zauber erlaubt dem Anwender ebenso, solche Effekte zu entfernen.~
+@49467 = ~Die Oberfläche dieses Pergaments zieren aufwändige kalligrafische Zeichen, die von einer behutsamen Hand geschrieben wurden. Die Worte beschreiben einen Zauber, der von Vichand entworfen wurde, einem Roten Magier von Tay. Er hat es ihm ermöglicht, bestimmte Ausgangsmaterialien, wie zum Beispiel Stein, mit krankheitshervorrufender negativer Energie zu durchsetzen. Der Zauber erlaubt dem Anwender ebenso, solche Effekte zu entfernen.~
 @49468 = ~Noch nicht. Wenn ich es bin, werde ich es Euch wissen lassen.~
 @49469 = ~Oh, na das ist eine andere Sache. Ich bin froh, dass Euch nichts passiert ist.~
 @49470 = ~Ich muss das natürlich der Flammenden Faust melden, aber da Ihr hier mit einer Faust reingekommen seid, bezweifle ich, dass sie irgendetwas unternehmen werden. Verschwindet!~
@@ -13374,10 +13383,10 @@ Ich habe mit Wynan Hess, dem obersten Zauberer der Brückenfeste, gesprochen. Un
 @49753 = ~Ah, ja? Nun, und ich würde gerne meine Flügel spreizen und zu Selûne fliegen. Aber wenn ich raten muss, dann würde ich vermuten, dass Ihr Eure Stiefel vorher bekommt. Aber Ihr werdet sie nicht eher bekommen, als ich sie versprochen habe. Kommt zurück, wenn ein Tag vergangen ist und ich werde sie für Euch parat haben.~
 @49754 = ~Willst du mir etwas sagen, Neffe?~
 @49755 = ~Mutter macht sich schreckliche Sorgen um dich, Hoach. Wenn das hier vorbei ist, musst du Meldung nach Baldurs Tor geben, dass du wohlauf bist.~ [BD49755]
-@49756 = ~Schätze, das kann ich schon tun. Vorausgesetzt, wir kommen hier lebend raus. Ich muss zugeben, dass ich gerade dazu tendiere, das nicht so zu sehen.~
+@49756 = ~Schätze, das kann ich schon tun. Vorausgesetzt, wir kommen hier lebend raus, wovon ich, ehrlich gesagt, im Moment nicht ausgehe.~
 @49757 = ~Ihr werdet das hier überstehen, Hoach Scharfmönch, das schwöre ich.~
 @49758 = ~Unter diesen Umständen scheint das keine kluge These zu sein.~
-@49759 = ~Setzt nichts voraus. Der einzige Weg zum Erfolg ist, das gewünschte Ergebnis zu bestimmen und danach zu handeln, ohne Zögern und Bedauern.~
+@49759 = ~Geht nicht von etwas aus, Der einzige Weg zum Erfolg ist, das gewünschte Ergebnis zu bestimmen und danach zu handeln, ohne Zögern und Bedauern.~
 @49760 = ~Caelar? Hab sie niemals selbst getroffen. Man sagt, dass sie ein Händchen für den Umgang mit Leuten hat. Was den Kreuzzug angeht – nun, er ist außerhalb dieser Mauern und ich bin hier drin. Im Großen und Ganzen scheint das das Beste zu sein. Ich weiß nicht viel darüber, um die Wahrheit zu sagen.~
 @49761 = ~Wenn Ihr mich jetzt entschuldigt, ich habe Arbeit zu erledigen. Passt auf Euch auf.~
 @49762 = ~Würde sagen, es muss schon irgendwie gehen. Es gibt manche, die haben es schlimmer getroffen als ich, so viel steht fest.~
@@ -14512,7 +14521,7 @@ Gewicht: 2~
 @50953 = ~Nicht jetzt.~
 @50957 = ~Ich gebe Rat bei taktischen Bewegungen und Truppenversorgungen. Ich bin seit Jahren im Ruhestand, aber mein Verstand ist noch immer scharf.~ [BD50957]
 @50958 = ~Offensichtlich. Was habt Ihr vor Eurem Ruhestand gemacht?~
-@50960 = ~Ich war eine Aufseherin in der Stadtwache von Tiefwasser. Ich bin mit achtzehn Jahren eingetreten und habe über dreizig Jahre gedient.~
+@50960 = ~Ich war eine Aufseherin in der Stadtwache von Tiefwasser. Ich bin mit achtzehn Jahren eingetreten und habe über dreißig Jahre gedient.~
 @50961 = ~Drei Dekaden … Ihr habt Euch Euren Ruhestand verdient. Dennoch seid Ihr hier, mitten drin im Schlamassel.~
 @50962 = ~Also hat der Kreuzzug Euch aus Eurem Ruhestand gerissen? Das muss ärgerlich sein.~
 @50964 = ~Mich stört es nicht, strategische Planungen durchzuführen. Eigentlich gefällt es mir sogar. Aber an den Kämpfen werde ich nicht teilnehmen. Meine Tage als Kämpferin sind vorüber.~
@@ -15178,7 +15187,7 @@ Gewicht: 2~
 @51766 = ~(keuch) Ich dachte, wir würden niemals wieder raufgelangen! Es tut gut, wieder die Oberfläche zu sehen.~ [BD51766]
 @51767 = ~Wer seid Ihr und was wollt Ihr, Meister Gnom?~
 @51768 = ~Das ist nicht die Oberfläche, müsst Ihr wissen. Es ist eine Höhle.~
-@51769 = ~Ihr habt dreizig Sekunden, um Euch zu erklären, bevor ich mit dem Massakrieren beginne.~
+@51769 = ~Ihr habt dreißig Sekunden, um Euch zu erklären, bevor ich mit dem Massakrieren beginne.~
 @51770 = ~Grüße, Fremder. Trotz all dem Staub kann ich sehen, dass Ihr ebenso ein Gnom seid.~
 @51771 = ~Oberfläche ist relativ, Partner. Wenn ein fehlgebrauter Trank Euch in lebendigen Stein verwandelt, dann wisst Ihr, was ich meine.~ [BD51771] ~Oberfläche ist relativ, Partnerin. Wenn ein fehlgebrauter Trank Euch in lebendigen Stein verwandelt, dann wisst Ihr, was ich meine.~ [BD51771]
 @51772 = ~Ein Trank hat Euch zu Stein verwandelt? Seid Ihr eine Art Alchemist?~
@@ -15194,7 +15203,7 @@ Gewicht: 2~
 @51785 = ~Wenn Ihr weiterschlendern müsst, verstehe ich das. Wir sind hier, falls Ihr was braucht.~ [BD51785]
 @51787 = ~(Die pilzartige Kreatur wiegt sich still vor und zurück.)~
 @51789 = ~Qualität und Wirksamkeit garantiert.~ [BD51789]
-@51790 = ~Ahhh … Mutter? Bist du das, Mutter? Ich … ich kann nichts sehen, ich, ich … ahhhh…~
+@51790 = ~Ahhh… Mutter? Bist du das, Mutter? Ich … ich kann nichts sehen, ich, ich … ahhhh…~
 @51794 = ~Eure Mutter? Sehe ICH etwa wie Eure Mutter aus? Oh, wartet Mal, Ihr seid ja blind. Vergesst, dass ich etwas gesagt habe. Verzeihung.~
 @51798 = ~Ich lebe? Aber wie …~
 @51808 = ~Ich sollte lieber meine Reise zum Depot fortführen. Die Sah… die Fischmenschen sind im Vergleich zu meiner Kommandantin harmlos. Mein Wohlergehen ist ihr egal. Hierfür werde ich wohl eine Abreibung kriegen. Nochmals danke und lebt wohl.~
@@ -16993,7 +17002,6 @@ Ich habe einen merkwürdigen Mann getroffen, der sich in meinen Quartieren im He
 @53480 = ~Wenn das hier vorbei und die Welt wieder sicher ist, werde ich Euch zeigen, wie tief meine Leidenschaft wirklich reicht.~ [BD53480]
 @53481 = ~Ich hätte das erwarten sollen.~ [BD53481]
 @53482 = ~Rasaad … seht mich nicht so an.~
-@53484 = ~Geht weg. Geht weg!~
 @53485 = ~Was? Wie sehe ich Euch an? Was seht Ihr in meinem Blick?~ [BD53485]
 @53487 = ~Das ist alles ein schreckliches Missverständnis. Bitte, Rasaad, Ihr müsst mir glauben.~
 @53488 = ~Lasst mich allein! Ich kann es nicht ertragen Euch anzublicken.~
@@ -17071,7 +17079,7 @@ Ich habe einen merkwürdigen Mann getroffen, der sich in meinen Quartieren im He
 @53561 = ~Eigentlich fühle ich mich zu Neera hingezogen.~
 @53562 = ~Um Euch die Wahrheit zu sagen, schwirrt mir Corwin im Kopf herum.~
 @53563 = ~Glint und ich sind dabei, mehr als nur Freunde zu werden.~
-@53564 = ~Dorn ist der einzige, der in meinem Herzen Platz hat.~
+@53564 = ~Dorn ist der Einzige, der in meinem Herzen Platz hat.~
 @53565 = ~Ich finde Viconia sehr faszinierend.~
 @53566 = ~Es gibt keine außer Euch, Safana.~
 @53567 = ~Ich kann mir im Moment nicht vorstellen, mit irgendjemandem eine Romanze zu führen. Nicht während eines anhaltenden Krieges.~
@@ -17330,7 +17338,7 @@ Ich habe einen merkwürdigen Mann getroffen, der sich in meinen Quartieren im He
 @53837 = ~Eigentlich fühle ich mich zu Neera hingezogen.~
 @53838 = ~Um Euch die Wahrheit zu sagen, Corwin schwirrt mir oft im Kopf herum.~
 @53839 = ~Glint und ich sind dabei, mehr als Freunde zu werden.~
-@53840 = ~Dorn ist der einzige, der in meinem Herzen Platz hat.~
+@53840 = ~Dorn ist der Einzige, der in meinem Herzen Platz hat.~
 @53841 = ~Ich finde Safana sehr anziehend.~
 @53842 = ~Niemanden außer Euch, Viconia.~
 @53843 = ~Niemand besonderen.~
@@ -18197,7 +18205,7 @@ Ich habe einen merkwürdigen Mann getroffen, der sich in meinen Quartieren im He
 @54858 = ~Machts gut! Wenn wir uns nicht wiedersehen, will ich, dass Ihr wisst, dass … dass die Zeit, die wir zusammen verbracht haben … Sie war … Tut mir leid, ich kann das nicht. Vergebt mir, ich kann es nicht.~ [BD54858]
 @54860 = ~Gut, das ist gut. Haltet den Kopf hoch. Ich, ähm, muss Euch etwas fragen.~ [BD54860]
 @54861 = ~Beinahe hättet Ihr das auch nicht. Ich brauchte ein wenig, um das zu verarbeiten, was Ihr ge… was sie gesagt haben, das Ihr getan habt. Und ich habs immer noch nicht komplett begriffen.~ [BD54861]
-@54862 = ~Wart Ihr … wart Ihr mit ihr zusammen? Habt Ihr sie getötet? Ich habe Euch gesehen, wisst Ihr. Das Blut an Euren Händen, der Dolch zu Euren Füßen …~ [BD54862]
+@54862 = ~Wart Ihr … wart Ihr mit ihr zusammen? Habt Ihr sie getötet? Ich habe Euch gesehen, wisst Ihr? Das Blut an Euren Händen, der Dolch zu Euren Füßen …~ [BD54862]
 @54863 = ~Hört mir zu, Glint. Ob ich lebe oder sterbe, spielt keine Rolle, aber Ihr müsst mir Folgendes glauben: Zwischen mir und Skie war nichts. Ich hatte keinen Grund, sie zu töten. Keinen! Ich weiß nicht, was in der Nacht passiert ist – noch nicht. Aber ich habe Skie Silberschild nicht getötet. Das hätte ich gar nicht gekonnt.~
 @54864 = ~Ja, nicht ganz das perfekte Verbrechen, oder?~
 @54865 = ~Denkt Ihr wirklich, ich sei so dumm? Ich hatte genügend Möglichkeiten, das Bauernmädchen umzubringen. Warum hätte ich sie so töten sollen? Warum hätte ich dort einfach so stehen sollen, in Ihrem Blut getränkt? Nein, ich weiß nicht nicht, was passiert ist. Aber ich weiß, was nicht passiert ist.~
@@ -18216,7 +18224,7 @@ Ich habe einen merkwürdigen Mann getroffen, der sich in meinen Quartieren im He
 @54877 = ~Nichts, das ich seit der Vernichtung von Sarevok nicht schon viele Male gehört hätte. Der Rat ist schwach. Er muss abgelöst werden.~
 @54878 = ~Ich habe drei Adlige gehört, die Pläne gegen die Fürsten von Baldurs Tor schmieden. Pläne, bei denen ich sehr gerne mitmachen würde.~
 @54879 = ~Ich schlage vor, wir kommen ein andern Mal zusammen. Guten Tag Euch allen.~
-@54880 = ~Das einzige, was Ihr macht, ist, ins Gefängnis zu gehen.~
+@54880 = ~Das Einzige, was Ihr macht, ist, ins Gefängnis zu gehen.~
 @54881 = ~Mir wäre nichts lieber, als Euch adlige Leute Eures Weges gehen zu lassen. Und noch lieber, Euch diesen Brief wiederzugeben – für einen gewissen Preis.~
 @54882 = ~Mir wäre nichts lieber, als Euch adlige Leute Eures Weges gehen zu lassen. Und noch lieber zu vergessen, was ich diese Nacht gehört habe – für einen gewissen Preis.~
 @54883 = ~Seid nicht so erpicht darauf zu gehen, meine Dame. Der Rat bedeutet mir nichts. Und im Moment bedeute ich der Stadt ziemlich viel. Ich könnte Leuten wie Euch sehr nützlich sein.~
@@ -18391,6 +18399,7 @@ Ich habe einen merkwürdigen Mann getroffen, der sich in meinen Quartieren im He
 @55270 = ~Zurück oder Ihr könnt Euch von Euren Kniescheiben verabschieden!~ [GNOMEM05]
 @55273 = ~Aaah! Lauft! Lauft, was Ihr könnt!~ [GNOMEM08]
 @55278 = ~Kommt … näher.~ [GORBAT01]
+@55284 = ~Ahh… Verrat ist keine Überraschung für Dämonen, die nur aus Lügen bestehen …~ [GORBAT08]
 @55290 = ~Ja, hallo, guten Tag. Ein Materier, nicht wahr? Ich wusste, dass wir in die Materielle Ebene gezogen worden sind, aber ich war mir nicht völlig sicher bei all diesen … Störungen.~ [GORCAM06]
 @55291 = ~Wenn Ihr oder einer Eurer Begleiter bereit ist zu spielen, kommt wieder und sagt mir Bescheid. Es sei denn, Ihr habt Angst …~ [GORCAM08]
 @55294 = ~(seufz) Dann lasst Ihr mir keine andere Wahl. Ihr seid ein armseliger Verlierer!~ [GORCAM14]
@@ -18514,7 +18523,7 @@ Ich habe einen merkwürdigen Mann getroffen, der sich in meinen Quartieren im He
 @55731 = ~Wir müssen über Euren bevorstehenden Kampf gegen den Kreuzzug reden. Ich weiß, dass Ihr denkt, Ihr müsst das tun, aber ich sage Euch, dass Ihr es nicht müsst. Nicht nur, dass Ihr es nicht müsst, Ihr solltet es sogar nicht tun.~ [BD55731]
 @55732 = ~Ich will mit Euch über den bevorstehenden Kampf gegen den Kreuzzug reden. Ich kann es nicht, <CHARNAME>. Ich kann nicht mit Euch kommen.~ [BD55732]
 @55733 = ~Ich glaube, wir können von Hilfe sein.~
-@55734 = ~Kleriker sind nicht die einzigen, die Leute heilen können.~
+@55734 = ~Kleriker sind nicht die Einzigen, die Leute heilen können.~
 @55735 = ~Wir können helfen, sofern der Preis stimmt.~
 @55740 = ~Wenn Ihr die Schmiedin der Brückenfeste seid, habe ich eine Warnung für Euch. Der Kreuzzug hat es auf Euer Leben abgesehen.~
 @55743 = ~Das verlange ich auch nicht von Euch. Ihr seid hier sicherer.~
@@ -18980,7 +18989,7 @@ Durch die Aktivierung jedes einzelnen Menhirs habe ich die Stimme von Crommus, e
 @56095 = ~<CHARNAME> hat eine w-wichtige Rolle dabei gespielt, der Eisenkrise ein E-Ende zu s-setzen.~
 @56098 = ~Ich rede mir das gerne ein, aber um die Wahrheit zu sagen, leiste ich einfach Mari Gesellschaft. Sie ist diejenige, die den letzten Schlüssel besitzt, der das ganze verdammte Ding hier in Gang setzt.~
 @56099 = ~Der Mechanismus der Brücke ist alt. Er hat d-drei der verbleibenden v-vier Schlüssel zerbrochen. Es ist nur noch Maris übrig. Ich w-wollte mit B-Berghauer reden, damit s-sie einen neuen anfertigt, nur für alle F-Fälle, es h-hat aber in letzter Zeit nur wenig Gründe g-gegeben, die B-Brücke herunterzulassen.~
-@56100 = ~Ja, ich trage den einzigen Schlüssel. Das ist das Sicherste. Die Hälfte der Leute, die sich in der Feste verstecken, sind Fremde. Kann man nicht trauen. Nicht einem oder einer einzigen.~
+@56100 = ~Ja, ich trage den einzigen Schlüssel. Das ist das Sicherste. Die Hälfte der Leute, die sich in der Feste verstecken, sind Fremde. Kann man nicht trauen. Nicht einem oder einer Einzigen.~
 @56101 = ~Ich sehe, er ist in guten Händen. Passt auf ihn auf, Mari. Wenn die Götter uns wohlgesonnen sind, dauert es nicht mehr lange, bis die Zugbrücke wieder heruntergelassen werden kann.~
 @56102 = ~Das hat vermutlich eine Menge Desertationen verhindert.~
 @56103 = ~Ich will, dass Ihr die Zugbrücke sofort hinunterlasst, Mari.~
@@ -19109,7 +19118,7 @@ Durch die Aktivierung jedes einzelnen Menhirs habe ich die Stimme von Crommus, e
 @56262 = ~… Schweiß benetzt Eure Stirn, während Eure Finger versuchen, das Rad mit Druck davon zu überzeugen, die Zugbrücke herunterzulassen. Es hat fast eine volle Drehung hinter sich, als Ihr plötzlich ein lautes, metallisches Kreischen vernehmt. Das Rad steckt fest und gibt nicht nach. Die Zugbrücke verharrt an Ort und Stelle und kann nicht mehr bewegt werden.~
 @56265 = ~Nein, nichts. Wie geht es Euch?~
 @56267 = ~Erklärt mir, wie der Mechanismus funktioniert, der die Zugbrücke hinauf- und hinunterlässt.~
-@56268 = ~Darüber werdet Ihr mit Mari reden müssen. Sie ist die einzige, die das verdammte Ding in Gang setzen kann.~
+@56268 = ~Darüber werdet Ihr mit Mari reden müssen. Sie ist die Einzige, die das verdammte Ding in Gang setzen kann.~
 @56269 = ~Ihr wisst schon. Sind seid Wochen unter Belagerung. Das Essen wird knapp und jemand hat meinen Schinken aus dem Vorratsraum geklaut. Davon abgesehen kann ich mich nicht wirklich beklagen. Machts gut.~
 @56270 = ~Ja? Nun, und ich will meine Flügel spreizen und zu Selûne fliegen. Und wenn ich wetten müsste, dann würde ich darauf setzen, dass das eher passiert, als dass Ihr Mari davon überzeugen könnt, die Brücke herunterzulassen. Wenn man bedenkt, dass sie die einzige ist, die den Mechanismus in Gang setzen kann … Na, ich wünsche Euch viel Glück.~
 @56271 = ~Ach, wenn ich mir nur Flügel wachsen lassen und ins Reich der Mondmaid fliegen könnte. Eines Tages vielleicht …~ [BD56271]
@@ -19889,7 +19898,7 @@ Khalid hat die Halskette fertiggestellt und wird sie Jaheira in Kürze überreic
 @56853 = ~Ein Mann, der seine Daschemma aufgibt, ist kein Mann. Ich kann meine Hexe nicht verlassen.~
 @56854 = ~Was ist das? Ihr wollt Minsks Schwert nicht für Euch kämpfen lassen? Ihr wisst aber, dass Boo nicht bei Euch bleiben wird, wenn ich gehe, oder?~ [BD56854]
 @56855 = ~Ich fürchte, die Zeit ist gekommen, dass wir getrennte Wege gehen. Nehmt Boo und geht ins Lager zurück. Ich werde Euch dort treffen.~
-@56856 = ~Ich muss Euch eine Weile hier lassen, Minsk. Könnt Ihr das tun?~
+@56856 = ~Ich muss Euch eine Weile hierlassen, Minsk. Könnt Ihr das tun?~
 @56857 = ~Nun, ich will Boos Weisheit nicht missen. Ihr beide könnt bei mir bleiben.~
 @56858 = ~Der Hamster ist mir relativ egal, und so gehts mir in Wahrheit auch mit Euch. Euer Schwert jedoch ist ziemlich nützlich, daher dürft Ihr bei mir bleiben.~
 @56859 = ~Und meine Hexe wird bei mir bleiben?~
@@ -20577,7 +20586,7 @@ Gewicht: 1~
 @57534 = ~Argh! Nein, bitte, ich versuche, Euch wieder auszuzahlen, das schwöre ich! Bitte, gebt mir noch eine Chance. BITTE!~
 @57535 = ~<CHARNAME>! Hier … aarrgh … hier drüben. Ich b-bins, Ophyllis …~
 @57536 = ~Aaah… Au, aua. Au, au, au, das … das tut richtig weh …~
-@57537 = ~Na, jetzt hast du es … ahhh … hast du es wirklich zu weit getrieben, Ophyllis …~
+@57537 = ~Na, jetzt hast du es … ahhh… hast du es wirklich zu weit getrieben, Ophyllis …~
 @57538 = ~Mama? Bist … bist du das? Wartet, Ihr seid … Aargh! … Ihr seid nicht meine Mutter. Ihr seid ein Zelt.~
 @57539 = ~Oh, Dank sei … Dank sei den Göttern, ich habe Euch gefunden. Ich … ich glaube nicht, dass ich noch viel Zeit auf dieser … dieser Welt habe …~
 @57540 = ~Bewegt Euch nicht, Ophyllis. Ihr braucht Heilung.~
@@ -20769,11 +20778,11 @@ Ein Geisterdrachen bewacht den Eingang zu einem Ort, der Kanaglym genannt wird. 
 @57722 = ~Ich hoffe, wir treffen auf größeren Widerstand als diesen. Ich bin nicht dagegen, Ereignisse der … Dramatik wegen zu dramatisieren, aber ich hasse es, Geschichten frei erfinden zu müssen.~
 @57723 = ~Das habt Ihr davon, Ihr verdammten, trampeligen Ochsen! Wie gefällt Euch das?~
 @57725 = ~Lebt ruhig so wie eine Ratte, früher oder später werdet Ihr wie eine sterben.~
-@57726 = ~Das ist großartig. Das ist einfach fantastisch. Ich dachte schon, wir könnten es hier eine Stunde ohne sinnloses Blutvergießen schaffen, aber nein, nein, da ist es schon, genau nach sinnlosem Zeitplan.~
+@57726 = ~Das ist großartig. Das ist einfach fantastisch. Ich dachte schon, wir würden es eine Stunde ohne sinnloses Blutvergießen schaffen, aber nein, nein, da ist es schon passiert, genau nach sinnlosem Zeitplan.~
 @57727 = ~Lasst uns weiter vorrücken. Unser Vorteil wird geringer, je länger wir warten.~
 @57728 = ~Ich bin in etwas Warmes und Glitschiges getreten. Aaah, igitt, es ist ein Gesicht.~
 @57729 = ~Ein weiterer Sieg für den besten Krieger von Cyric! Blut und Seelen für den Gott des Mordes!~
-@57731 = ~Ich bin nicht verrückt, wisst Ihr. Ich bin wütend, aber das ist … ist wahrlich nicht das Gleiche.~
+@57731 = ~Ich bin nicht verrückt, wisst Ihr? Ich bin wütend, aber das ist … ist wahrlich nicht das Gleiche.~
 @57732 = ~War es das? Ich habe bessere Dinge zu tun, als meinen Hintern in einem nasskalten, stinkenden Loch abzufrieren.~
 @57738 = ~Macht die Taschen der Wachen leer. Sie werden Ihr Gold jetzt kaum mehr brauchen.~
 @57750 = ~Ich verrate Euch das umsonst: All dieses Blutvergießen macht mir mächtig Durst und Clangeddin höchstselbst möge mich niederstrecken, sollte ich lügen.~
@@ -21062,6 +21071,7 @@ Die Drow sind zu Shapur zurückgekehrt. Fast widerwillig hat Shapur mir gedankt,
 @58091 = ~D-Danke Euch, mein Freund. Ich will nicht eine einzige Stunde an diesem O-Ort bleiben, geschweige denn ewig.~ [BD58091] ~D-Danke Euch, meine Freundin. Ich will nicht eine einzige Stunde an diesem O-Ort bleiben, geschweige denn ewig.~ [BD58091]
 @58092 = ~Mir war klar, dass ich mich nicht in Gefahr befand. Ihr seid nicht ohne Schuld, <CHARNAME>, aber ich würde Euch mein Leben anvertrauen.~
 @58094 = ~Ich würde Euch helfen, wenn ich könnte, aber ich muss Caelar finden, bevor es zu spät ist, sofern es das nicht bereits ist.~
+@58095 = ~Nein! NEIN!~ [BD58095]
 @58096 = ~Ein andermal vielleicht. Seid gegrüßt, ich bin <CHARNAME>. Könnt Ihr mir etwas über den Mann erzählen, der hier lebt?~
 @58098 = ~Haltet Abstand. Ich habe gehört, was bei der Eberfellbrücke passiert ist.~
 @58099 = ~Ihr seid der Held von Baldurs Tor, nicht wahr? Ich hatte gedacht, Ihr wärt weg auf einer Mission.~ ~Ihr seid die Heldin von Baldurs Tor, nicht wahr? Ich hatte gedacht, Ihr wärt weg auf einer Mission.~
@@ -21118,13 +21128,12 @@ Die Drow sind zu Shapur zurückgekehrt. Fast widerwillig hat Shapur mir gedankt,
 @58153 = ~Eine was?~
 @58154 = ~Warum hat sie diese Leute unter ihrem Banner versammelt? Was ist ihr Ziel?~
 @58155 = ~Eine Aasimar – ein Wesen, dessen Blut auf die eine oder andere Weise vom Göttlichen berührt wurde.~
-@58156 = ~Ihr engster Berater ist ein Priester, der sich selbst Geehrter Bruder Ifearnan nennt. Er behauptet von sich, nicht einem einzelnen Gott oder Pantheon zu dienen, sondern allen. Caelar hat diese Ketzerei anscheinend akzeptiert.~ [BD58156]
+@58156 = ~Ihr engster Berater ist ein Priester, der sich selbst Geehrter Bruder Ifearnan nennt. Er behauptet von sich, nicht einem einzelnen Gott oder Pantheon zu dienen, sondern allen. Caelar hat diese Ketzerei anscheinend übernommen.~ [BD58156]
 @58157 = ~Und die Leute glauben diese offensichtlichen Lügen?~
-@58158 = ~Sie sagen, dass sie allen Göttlichen dienen? Zu welchem Zweck?~
 @58160 = ~Die „Strahlende Dame“, wie sie genannt wird, hat allen, die sich ihrer Armee anschließen, den Schutz der Götter versprochen. Für viele ist das genug.~
 @58161 = ~Was ihre Pläne anbelangt, weiß ich fast gar nichts. Ich bemerke nur, dass sie die Schwachen und Verzweifelten ausnutzt, und daher muss sie aufgehalten werden.~
 @58162 = ~Sie hat versucht mich umzubringen. Ich wünschte, ich wüsste warum und was sie sonst noch hofft zu erreichen.~
-@58163 = ~Ich bin ganz Eurer Meinung.~
+@58163 = ~Ich stimme voll und ganz zu.~
 @58164 = ~Wir werden ihrem Kreuzzug ein Ende setzen. Und ihr selbst auch.~
 @58165 = ~Dann sind wir da einer Meinung. Ich bin durch Eure Worte ermutigt und bitte Euch nun zu gehen, damit ich darüber beten kann. Vielen Dank, <CHARNAME>, Ihr habt mich für den bevorstehen Kampf beflügelt.~
 @58166 = ~Was immer ihre Ziele sind, ihre ketzerischen Lehren sind eine Abscheulichkeit. Sie lädt die Götter ein, ihren Zorn auf Toril abzuladen.~
@@ -21374,7 +21383,7 @@ Gewicht: 0~
 @58463 = ~Ist das so? Erzählt mir mehr. Ernsthaft, schließt Euch mir an. Ich kann Eure Gesellschaft gebrauchen – und ein wenig Rückendeckung, wenn die Dinge ungemütlicher werden.~
 @58464 = ~Ihr besitzt nicht die notwendige Kontrolle, die Eure Kräfte erfordern. Ihr hättet nicht hierherkommen sollen. Ihr seid eine Gefahr für uns alle.~
 @58466 = ~Ich bin dabei. Wenn ich noch einmal eine Predigt des Paladins mit anhören muss, dann werde ich … ich … ich … Ich weiß nicht, was ich dann tun werde. So wie ich mich kenne, irgendetwas, was ich bereuen würde. <CHARNAME>, nehmt mich mit.~
-@58467 = ~Ja, die Lage neigt dazu, so zu sein. Mal besser, mal schlechter zu sein, ist eigentlich das einzige, was sie tut.~
+@58467 = ~Ja, die Lage neigt dazu, so zu sein. Mal besser, mal schlechter zu sein, ist eigentlich das Einzige, was sie tut.~
 @58468 = ~Alles klaaaaar … Ich sehe nicht, wie diese Unterhaltung ein besseres Ende nehmen könnte als momentan, also werde ich Euch einfach gehen lassen, was? Ja, ja, das werde ich. Guten Tag.~
 @58469 = ~Spinnenbau~
 @58471 = ~Dem Gepolter und Getöse nach zu urteilen, hat irgendetwas sehr Großes die Höhlen betreten.~
@@ -23823,24 +23832,24 @@ Ich musste einen meiner Gefährten als Einsatz bei einer Wette mit dem Teufel Th
 @60072 = ~Irgendwelche weiteren Fragen?~
 @60073 = ~Erklärt mir, wie man Schlösser öffnet.~
 @60074 = ~Erzählt mir etwas über Schlüssel.~
-@60077 = ~Gut, lasst uns weiter gehen.~
+@60077 = ~Gut, lasst uns weitergehen.~
 @60078 = ~Seid vorsichtig. Solche alten Grüfte enthalten oftmals Fallen.~
 @60079 = ~Ihr könnt nach Fallen suchen, indem Ihr den viergezackten Stern aus der Aktionsleiste am unteren Bildschirmrand auswählt. Bewegt Euch langsam, es braucht ein paar Sekunden, bis ein Dieb eine Falle entdecken kann.~ ~Ihr könnt nach Fallen suchen, indem Ihr den viergezackten Stern aus der Aktionsleiste am unteren Bildschirmrand auswählt. Bewegt Euch langsam, es braucht ein paar Sekunden, bis eine Diebin eine Falle entdecken kann.~
 @60080 = ~Wenn Ihr einen Dieb in Eurer Gruppe habt, könnt Ihr ihn anweisen, nach Fallen Ausschau zu halten. Wählt dazu Euren Gefährten aus und danach den viergezackten Stern aus der Aktionsleiste am unteren Bildschirmrand. Bewegt Euch langsam, es braucht ein paar Sekunden, bis ein Dieb eine Falle entdecken kann.~
 @60081 = ~Wenn Ihr eine Falle findet, dann seht Ihr sie rot hervorgehoben. Ihr oder ein Dieb in Eurer Gruppe könnt die Falle entschärfen. Wählt den Charakter aus, der die Falle entschärfen soll, und dann das Symbol mit der Maske aus der Aktionsleiste am unteren Bildschirmrand. Danach wählt die rot hervorgehobene Falle aus.~
 @60082 = ~Irgendwelche weiteren Fragen?~
 @60083 = ~Sagt mir noch einmal, wie ich Fallen finden kann.~
-@60086 = ~Gut, lasst uns weiter gehen.~
+@60086 = ~Gut, lasst uns weitergehen.~
 @60087 = ~Das sieht wie ein herausfordernder Kampf aus. Ihr könnt den Kampf jederzeit pausieren, indem Ihr das Symbol mit dem Sonnen- oder Mondaufgang in der unteren linken Bildschirmecke auswählt oder indem Ihr die Leertaste drückt.~
 @60088 = ~Ihr solltet den Kampf regelmäßig pausieren, um Euren Gefährten Befehle zu erteilen. Wählt den Gefährten aus und danach einen Feind als Ziel. Das wird Euren Gefährten in den Kampf schicken. Ihr könnt ebenso einen Zauber durch das Symbol mit dem Halbmond und den Sternen aus der Aktionsleiste am unteren Bildschirmrand auswählen und danach einen Feind, um einen Zauber auf ihn zu wirken.~
 @60089 = ~Die Porträts Eurer Gefährten färben sich rot, wenn sie verletzt werden. Benutzt Heilmagie und -tränke, um sicherzustellen, dass sie nicht sterben. Denkt daran, Ihr könnt das Spiel jederzeit pausieren und Eure Gefährten anweisen, Tränke zu trinken.~
 @60090 = ~Wenn Ihr einen schwierigen Kampf beendet habt – oder denkt, dass einer hinter der nächsten Ecke lauern könnte –, dann schnellspeichert das Spiel, indem Ihr das Symbol mit dem Buch und dem Pfeil aus dem linken Menü auswählt. Ihr solltet Euch angewöhnen oft schnellzuspeichern. Noch irgendwelche anderen Fragen?~
 @60091 = ~Gebt mir nochmals Tipps für den Kampf.~
-@60094 = ~Gut, lasst uns weiter gehen.~
+@60094 = ~Gut, lasst uns weitergehen.~
 @60095 = ~Diese Tür hat ein komplizierteres Schloss. Es kann nicht geknackt werden, aber es könnte einen Schalter oder Hebel in der Nähe geben. Durchsucht den Raum und versucht, einen Mechanismus zu finden.~
 @60096 = ~Sieht so aus, als ob da drüben eine Kiste steht, die Ihr öffnen könnt. Ihr könnt alle Objekte in einem Raum, mit denen Ihr interagieren könnt, einfach lokalisieren, indem Ihr die Tabulatortaste drückt.~
 @60097 = ~Erklärt mir noch mal etwas über komplizierte Schlösser.~
-@60100 = ~Gut, lasst uns weiter gehen.~
+@60100 = ~Gut, lasst uns weitergehen.~
 @60101 = ~Manche Ungeheuer, insbesondere körperlose wie Geister, können nur durch magische Waffen verletzt werden. Anderen Ungeheuern kann man nur durch Waffen mit Wuchtschaden oder Klingenwaffen beikommen.~
 @60102 = ~Da Ihr eine entsprechende Klasse besitzt, könnt Ihr Untote bannen. Wählt das Symbol mit dem Totenschädel aus der Aktionsleiste am unteren Bildschirmrand aus. Manche Untote sind zu mächtig, als dass sie gebannt werden könnten, aber andere werden durch diese Fähigkeit beeinflusst.~
 @60103 = ~Wenn Eure Gefährten ein Ungeheuer nicht verletzen können, werden sie es Euch wissen lassen. Versucht, sie andere Waffen benutzen oder Zauber wirken zu lassen, wenn das passiert. Irgendwelche weiteren Fragen?~
@@ -24413,9 +24422,9 @@ Gewicht: 0~
 @60623 = ~Ihr glaubt, ich sei zu weit gegangen?~
 @60624 = ~Ich bezweifle, dass ihr bei irgendetwas in Eurem Leben still danebenstandet.~
 @60625 = ~Dann geht, oder noch besser: lauft. Ihr mögt nicht stillstehen, aber ich kann arrangieren, dass Ihr still unter der Erde liegt.~
-@60626 = ~Verspottet mich, wenn Ihr wollt. Es kümmert mich wenig, was Ihr denkt. Was Ihr tut, ist von Bedeutung für mich. Und was Ihr in letzter Zeit getan habt, verärgert mich. Wenn Ihr diesen Weg noch weiter geht, werdet Ihr es ohne mich an Eurer Seite tun müssen. Ich warne Euch nun aus Respekt für Euch, aber das werde ich kein zweites Mal tun.~
+@60626 = ~Verspottet mich, wenn Ihr wollt. Es kümmert mich wenig, was Ihr denkt. Was Ihr tut, ist von Bedeutung für mich. Und was Ihr in letzter Zeit getan habt, verärgert mich. Wenn Ihr diesen Weg noch weitergeht, werdet Ihr es ohne mich an Eurer Seite tun müssen. Ich warne Euch nun aus Respekt für Euch, aber das werde ich kein zweites Mal tun.~
 @60627 = ~Nicht so weit, dass Ihr nicht noch umdrehen könntet. Aber dieser Tag kommt. Und wenn er das tut, dann habe ich keine Wahl – auch wenn es mich noch so schmerzt –, als dass ich Euch Eurem Schicksal überlassen muss. Lasst es nicht dazu kommen. Bitte, nicht.~
-@60628 = ~Ihr bedroht meine Frau? Ihr geht zu weit, <CHARNAME>. Und ich sage Euch, dass einer von uns nicht mehr weiter gehen wird. Verteidigt Euch!~
+@60628 = ~Ihr bedroht meine Frau? Ihr geht zu weit, <CHARNAME>. Und ich sage Euch, dass einer von uns nicht mehr weitergehen wird. Verteidigt Euch!~
 @60629 = ~Ich werde gehen, und das mit Freuden. Ich hatte gedacht, dass ich den Gestank, der Euch umgibt, ertragen könnte, aber ich bin glücklicher, es nicht länger tun zu müssen.~
 @60630 = ~Dann mag es noch Hoffnung für Euch geben.~
 @60631 = ~Ich hatte gehofft, dass Ihr Euch selbst retten könntet, <CHARNAME>. Ich war dumm das anzunehmen. Ihr habt eine Grenze überschritten, von der Ihr niemals mehr zurückkönnt. Ihr seid ein Verfechter des Bösen. Ich will und kann an so einem Bösen nicht beteiligt sein.~
@@ -24582,7 +24591,7 @@ Gewicht: 0~
 @60832 = ~Ich könnte etwas magische Unterstützung gebrauchen.~
 @60833 = ~Sagt Ihr es mir. Habt Ihr irgendwelche seltenen Gegenstände, die ich gegen unsere Feinde verwenden könnte?~
 @60834 = ~Ihr scheint arg beschäftigt zu sein. Ich werde Euch Euren Pflichten überlassen. Lebt wohl.~
-@60835 = ~Lasst sehen, was Ihr habt.~
+@60835 = ~Schauen wir mal, was ich da habe.~
 @60836 = ~Noch etwas?~
 @60837 = ~Ich benötige Heilung.~
 @60838 = ~Was für Tränke habt Ihr vorrätig?~
@@ -24692,7 +24701,7 @@ Ich bin vor einer Tür auf den Schatten eines enormen Drachens gestoßen. Der Dr
 @60943 = ~Wo immer wir hingehen, lasst uns dort schnell hingelangen. Zwischen einer Menschenmenge und einem Mob liegt nur ein schmaler Grat, und ich wäre lieber nicht draußen, wenn dieser überschritten wird.~
 @60944 = ~Wohin GEHEN wir denn?~
 @60945 = ~Ihr habt keinen Sinn für Abenteuer.~
-@60946 = ~Zeigt etwas Rückrat. Ihr seid ein Hauptmann der Flammenden Faust.~
+@60946 = ~Zeigt etwas Rückgrat. Ihr seid ein Hauptmann der Flammenden Faust.~
 @60947 = ~Und ich will noch lange genug leben, um Oberst zu werden. Gehen wir es an oder nicht?~
 @60948 = ~Wo sollen wir hingehen?~
 @60949 = ~Tun wir. Folgt mir!~
@@ -24846,7 +24855,7 @@ Ich bin vor einer Tür auf den Schatten eines enormen Drachens gestoßen. Der Dr
 @61095 = ~Dumm. Nicht gut, wenn die Leute Euch kennen.~ [BD61095]
 @61096 = ~Dreht das Rad, Ihr primitiver Klotz. Bringt mich hinauf nach Drachenspeer.~
 @61098 = ~Ich bin <CHARNAME>, Held von Baldurs Tor. Ich bin gekommen, um Caelar für ihre Verbrechen zur Rechenschaft zu ziehen.~ ~Ich bin <CHARNAME>, Heldin von Baldurs Tor. Ich bin gekommen, um Caelar für ihre Verbrechen zur Rechenschaft zu ziehen.~
-@61100 = ~Ein ausgebranntes Feuer kann nicht erneut entfacht werden, genau wie ein totes Kind von Bhaal nicht auferstehen kann. Asche ist das einzige, was in beiden Fällen übrig bleibt.~
+@61100 = ~Ein ausgebranntes Feuer kann nicht erneut entfacht werden, genau wie ein totes Kind von Bhaal nicht auferstehen kann. Asche ist das Einzige, was in beiden Fällen übrig bleibt.~
 @61102 = ~Und wenn ich mir gefällt, die Hauptperson in diesen Geschichten voller Wunder und Abenteuer zu sein?~
 @61103 = ~Das ist das mit Abstand das Vernünftigste, was ich seit einem Zehntag gehört habe. Offensichtlich ist etwas sehr, sehr falsch in meinem Leben gelaufen.~
 @61105 = ~Was ist das, Byzon? Hä? Was ist das?~ [BD61105]
@@ -25218,8 +25227,7 @@ Ich sollte das Heilmittel zu Dosia im Lager bringen.
 
 Ich habe ein potenzielles Heilmittel entdeckt. Ich sollte ins Lager zurückkehren und versuchen, die Soldaten zu heilen.~
 @61444 = ~Links um!~
-@61445 = ~Schlehdornrinden-Heilmittel~
-@61446 = ~Die modrige Rinde des Schlehdornbaums könnte als Heilmittel für kranke Soldaten im Lager der Verbündeten dienen.
+@61446 = ~Die modrige Rinde des Schwarzdornbaums könnte als Heilmittel für kranke Soldaten im Lager der Verbündeten dienen.
 
 EIGENSCHAFTEN:
 
@@ -25244,12 +25252,12 @@ Dosia hat mir von ihrer Kindheit in Dolchfurt und ihren Erinnerungen an die letz
 
 Sobald ich mit ein paar Leuten über ihre Erfahrungen im Kampf gesprochen habe, kann ich zu Aufseherin Zweikante zurückkehren.
 
-Wächterin Halasan ist ihrem Beruf allemal ergeben. Sie ist hier, um zu kämpfen. Aber auch, um sicherzustellen, dass ihre Soldaten lebend hier herauskommen, zumindest so viele wie möglich.~
+Wächterin Halasan ist ihrem Beruf allemal ergeben. Sie ist hier, um zu kämpfen. Aber auch um sicherzustellen, dass ihre Soldaten lebend hier herauskommen, zumindest so viele wie möglich.~
 @61453 = ~Erinnerungen an vergangene Schlachten
 
 Sobald ich mit ein paar Leuten über ihre Erfahrungen im Kampf gesprochen habe, kann ich zu Aufseherin Zweikante zurückkehren.
 
-Wächterin Halasan ist ihrem Beruf allemal ergeben. Sie ist hier, um zu kämpfen. Aber auch, um sicherzustellen, dass ihre Soldaten lebend hier herauskommen, zumindest so viele wie möglich. Sie hat einen Bekannten im gegnerischen Lager, einen Kindheitsfreund namens Tristian. Es muss eine schwierige Situation für sie sein, aber Halasan hat sich klar dem Sieg verschrieben.~
+Wächterin Halasan ist ihrem Beruf allemal ergeben. Sie ist hier, um zu kämpfen. Aber auch um sicherzustellen, dass ihre Soldaten lebend hier herauskommen, zumindest so viele wie möglich. Sie hat einen Bekannten im gegnerischen Lager, einen Kindheitsfreund namens Tristian. Es muss eine schwierige Situation für sie sein, aber Halasan hat sich klar dem Sieg verschrieben.~
 @61454 = ~Erinnerungen an vergangene Schlachten
 
 Sobald ich mit ein paar Leuten über ihre Erfahrungen im Kampf gesprochen habe, kann ich zu Aufseherin Zweikante zurückkehren.
@@ -26403,7 +26411,7 @@ ETW0-Bonus:
   –1
   –3 gg. Trolle
 Schaden: 1W10 +1 (Klinge)
-Schadenbonus: +2 (Feuer) gg. Trolle
+Schadensbonus: +2 (Feuer) gg. Trolle
 Initiativefaktor: 9
 Fertigkeit: Zweihänder
 Typ: 2-händig
@@ -27145,7 +27153,7 @@ Mindeststärke: 15
 
 Gewicht: 35~
 @61982 = ~Langschild +2~
-@61983 = ~Dies ist ein Schild der Elitesöldner „Die allzeit bereiten Dragoner“ aus Calimshafen. Die Einheit wurde schon vor langer Zeit aufgrund politischer Intrigen aufgelöst. Die Dragoner waren mit der bestmöglichen Ausrüstung ausgestattet. Ihre Schilde waren extrem leicht und boten dennoch einen außergewöhnlich guten Schutz. Da diese Schilde eine enorme Größe haben, blockieren sie die Schildhand natürlich vollständig.
+@61983 = ~Dies ist ein Schild der Elitesöldner „Die allzeit bereiten Dragoner“ aus Calimhafen. Die Einheit wurde schon vor langer Zeit aufgrund politischer Intrigen aufgelöst. Die Dragoner waren mit der bestmöglichen Ausrüstung ausgestattet. Ihre Schilde waren extrem leicht und boten dennoch einen außergewöhnlich guten Schutz. Da diese Schilde eine enorme Größe haben, blockieren sie die Schildhand natürlich vollständig.
 
 EIGENSCHAFTEN:
 
@@ -27270,7 +27278,7 @@ Geschoss
 
 Gewicht: 1~
 @62009 = ~Siebenmeilenstiefel~
-@62010 = ~Diese Stiefel sind aus gegerbten Leder eines Tieres wie z. B. einem Pferd oder einem Geparden gemacht. Sie werden nach der Fertigung verzaubert, sodass der Träger sich fast so schnell wie das jeweilige Tier bewegen kann. Schuhwerk dieser Art ist teuer, da es einem erlaubt, seine Feinde auszumanövrieren oder ihnen zu entkommen. Die Stiefel ermüden den Träger nicht über die Belastung der normalen Bewegungsrate hinaus.
+@62010 = ~Diese Stiefel sind aus gegerbten Leder eines Tieres wie zum Beispiel einem Pferd oder einem Geparden gemacht. Sie werden nach der Fertigung verzaubert, sodass der Träger sich fast so schnell wie das jeweilige Tier bewegen kann. Schuhwerk dieser Art ist teuer, da es einem erlaubt, seine Feinde auszumanövrieren oder ihnen zu entkommen. Die Stiefel ermüden den Träger nicht über die Belastung der normalen Bewegungsrate hinaus.
 
 EIGENSCHAFTEN:
 
@@ -27383,7 +27391,7 @@ Rettungswurf: Speziell (gg. Zauber)
 
 Der Anwender erzeugt mit diesem Zauber eine Kugel aus rasiermesserscharfen Klingen, die ihn umgibt und so ein fast undurchdringliches Hindernis darstellt. Jedes Wesen, das durch die wirbelnden Klingen hindurch will, erleidet 10W10 Schadenspunkte. Wesen, die sich im Wirkungsbereich der Klingen aufhalten, wenn der Zauber gewirkt wird, steht ein Rettungswurf mit einem Malus von –2 gegen Zauber zu. Gelingt der Rettungswurf, erleidet das Wesen keinen Schaden.~
 @62049 = ~Meuchelmord
-Mithilfe dieser Fähigkeit kann ein erfahrener Dieb all die vielen Tricks, die er in zahllosen Kämpfen gelernt hat, geballt einsetzen und seinen Gegner so überrumpeln, dass jeder Schlag, den er in der nächsten Runde ausführt, wie ein hinterhältiger Angriff zählt, d. h. der Multiplikator wird für 1 Runde auf jeden Schlag des Diebes angewandt.~
+Mithilfe dieser Fähigkeit kann ein erfahrener Dieb all die vielen Tricks, die er in zahllosen Kämpfen gelernt hat, geballt einsetzen und seinen Gegner so überrumpeln, dass jeder Schlag, den er in der nächsten Runde ausführt, wie ein hinterhältiger Angriff zählt, das heißt der Multiplikator wird für 1 Runde auf jeden Schlag des Diebes angewandt.~
 @62050 = ~Tod entrinnen~
 @62051 = ~Tod entrinnen
 Mit einer unglaublichen Willensanstrengung kann ein hochstufiger Spitzbube dank dieser Fähigkeit oft dem sicheren Tod entrinnen. Die Wirkungsdauer der Fähigkeit beträgt 5 Runden. Der Spitzbube erhält einen Bonus von –5 auf Rettungswürfe gegen Tod, +20 Trefferpunkte und ist außerdem für die Wirkungsdauer gegen Todesmagie immun.~
@@ -29186,7 +29194,7 @@ Gewicht: 10~
 @63595 = ~Wenn nich’, dann hatte der Magier Kaltherd ’ne Truhe, die er unter die Lupe nehmen wollte. Er war der Erste, der gefallen is’. Bezweifle, dass er was dagegen hat, wenn ich sie mir als Bezahlung für meine Mühen nehm’.~
 @63596 = ~Die Kleriker hab’n sich nach unten gegrab’n. Fünf, sechs Tunnel hab’n sie angefangen und Ausschau gehalten nach dem, was Tiefader da auch immer gesucht hat – irgendein Metall, von dem er ’ne Vision hatte. Vision, pah … Hatte vermutlich nur einen sitzen. Aber Kaltherd is’ hinzugekommen. Scheint mir nich’ einer zu sein, der seine Zeit mit Hirngespinsten verschwendet.~
 @63597 = ~Wie auch immer, sie hab’n nach unten gegrab’n und sind auf … irgendwas gestoßen. War keine Erzader, sondern ’s war voll mit den Dingern, gegen die Ihr mir geholfen habt. ’ne Menge davon.~
-@63598 = ~Kaltherd is’ zuerst nach unten. Konnte keine Untoten abwehr’n, wie die Kleriker es konnt’n – nich’, dass es ihnen lange was genützt hätte. Zweimal blinzeln un’ der halbe Orden war verschwund’n. Ich bin mit den and’ren zurückgefallen. Hab ihnen gesagt, sie sollens lass'n und rauskommen, aber Auchlin Tiefader wollte nirgendwo hingehen – nich’, wenn es bedeutet hätte, diese Bestien auf die Oberfläche loszulass'n.~
+@63598 = ~Kaltherd is’ zuerst nach unten. Konnte keine Untoten abwehr’n, wie die Kleriker es konnt’n – nich’ dass es ihnen lange was genützt hätte. Zweimal blinzeln un’ der halbe Orden war verschwund’n. Ich bin mit den and’ren zurückgefallen. Hab ihnen gesagt, sie sollens lass'n und rauskommen, aber Auchlin Tiefader wollte nirgendwo hingehen, nich’ wenn es bedeutet hätte, diese Bestien auf die Oberfläche loszulass'n.~
 @63599 = ~Aber er konnte nichts ausricht’n. ’n paar sind rausgekommen – Ihr habt mich gegen die kämpf’n sehen. Da, wo sie herkomm’n, gibts noch mehr. Sobald ich meine Kräfte zurückhab, geh ich noch mal rein, um zu seh’n, ob noch einer am Leben is’. Wenn nich’, werd ich, ähm, nach ’nem Weg schau’n, wie ich mir meine Zeit bezahl’n lassen kann, wenn Ihr wisst, was ich meine.~
 @63600 = ~Da sind gute Zwerge in Not und alles, was Euch interessiert, ist Gold?~
 @63602 = ~Dann werde ich Euch ausruhen lassen.~
@@ -29694,7 +29702,7 @@ Gewicht: 1~
 Die Handschrift auf der zweiten Seite ist adretter und einfacher zu entziffern. Sie ist wahrscheinlich das Werk eines professionellen Schreibers, vermutlich eine Kopie oder Transkription von Worten eines anderen:
 
 „Zur Sache der Phylakteria
-Das Phylakterium ist vom Leichnam gleichzeitig die Quelle seiner größten Macht und die Quelle seiner größten – vielleicht sogar einzig wesentlichen – körperlichen Schwäche. Jeder unabhängige Leichnam sollte bestrebt sein, für die Sicherheit seines Phylakteriums jederzeit Sorge zu tragen. Auch wenn es nicht unbedingt erforderlich ist, ist der Übergang vom Sterblichen zum Leichnam am einfachsten zu bewerkstelligen, wenn die Person zum Gegenstand, der die Seele des Übergehenden enthält (wie z. B. das Phylakterium), ein persönliche Beziehung hat. Das ist ganz besonders der Fall, wenn das Ritual des Übergangs von jemandem durchgeführt wird, der nicht selbst das Ziel der Transformation ist.“~
+Das Phylakterium ist vom Leichnam gleichzeitig die Quelle seiner größten Macht und die Quelle seiner größten – vielleicht sogar einzig wesentlichen – körperlichen Schwäche. Jeder unabhängige Leichnam sollte bestrebt sein, für die Sicherheit seines Phylakteriums jederzeit Sorge zu tragen. Auch wenn es nicht unbedingt erforderlich ist, ist der Übergang vom Sterblichen zum Leichnam am einfachsten zu bewerkstelligen, wenn die Person zum Gegenstand, der die Seele des Übergehenden enthält (wie zum Beispiel das Phylakterium), ein persönliche Beziehung hat. Das ist ganz besonders der Fall, wenn das Ritual des Übergangs von jemandem durchgeführt wird, der nicht selbst das Ziel der Transformation ist.“~
 @64112 = ~Amulett des Hüters der Geheimnisse unter dem Berg~
 @64113 = ~Nach erster Prüfung scheint dieser einfache Talisman aus Eisen geschmiedet zu sein. Eine eingehendere Untersuchung verrät, dass das Eisen nur eine dünne Hülle ist, welche wertvollere Materialien im Inneren verbirgt. Die Kettenglieder sind aus Gold, ein versteckter Riegel an dem Talisman lässt ihn aufspringen und fördert einen funkelnden Smaragd zutage.
 
@@ -29745,7 +29753,7 @@ Gewicht: 1~
 @64146 = ~Ja, lasst uns zum Herzogspalast zurückgehen.~
 @64147 = ~Sagt mir einfach, wenn Ihr bereit seid aufzubrechen.~ [BD64147]
 @64148 = ~Den Göttern sei Dank, es ist vorbei!~ [BD64148]
-@64149 = ~Halt! Uns wurde aufgetragen, diesen Ort zu bewachen, und daher werdet Ihr keinen Schritt weiter gehen!~
+@64149 = ~Halt! Uns wurde aufgetragen, diesen Ort zu bewachen, und daher werdet Ihr keinen Schritt weitergehen!~
 @64150 = ~Ihr seid Söldner? Vielleicht können wir zu einer Übereinkunft kommen.~
 @64151 = ~Ich bin bis hierhergekommen. Ihr werdet mich nicht aufhalten können.~
 @64152 = ~Bereitet Euch vor zu sterben!~
@@ -30450,7 +30458,7 @@ Selbst innerhalb des Herzogspalasts bin ich nicht sicher. Imoen wurde Opfer von 
 @64616 = ~Sie ist hier, Großherzogin Jannath, aber sie braucht Hilfe.~ [BD64616]
 @64617 = ~Lasst mich sie sehen.~ [BD64617]
 @64618 = ~Vensther und die anderen Heiler kümmern sich unten um die Verwundeten. Ich bin ein wenig in den Heilkünsten bewandert und habe ein paar Tränke, vielleicht kann ich helfen.~ [BD64618]
-@64619 = ~Herzogin Jannath, worum geht es hier überhaupt?~
+@64619 = ~Herzogin Jannath, was ist hier überhaupt los?~
 @64620 = ~Mehrere Attentäter haben es geschafft, den Palast zu infiltrieren. Einige Wachen sind auf sie gestoßen und haben Alarm geschlagen. Eine Handvoll der Angreifer wurden getötet, der Rest hat sich im Gebäude verteilt und den Weg zu Euch gefunden. Sie haben auch meinen Lehrling verwundet.~ [BD64620]
 @64621 = ~Die Klingen der Attentäter sind mit einem mysteriösen Gift bestrichen, aber ich glaube, ich kann sie retten …~ [BD64621]
 @64622 = ~Was kann ich tun, um zu helfen?~
@@ -31056,9 +31064,9 @@ Mit dem Zurückweichen der Lakaien der Strahlenden Dame und der beendeten Gefahr
 @65119 = ~Ich muss diese Fässer für den Transport nach Drachenspeer bereitmachen. Tut mir leid, zu ungehobelt zu sein, aber Korporal Duncan wird sauer, wenn er sieht, dass ich meine Zeit mit dem Helden verschwende, also muss ich Euch einen schönen Tag wünschen.~ ~Ich muss diese Fässer für den Transport nach Drachenspeer bereitmachen. Tut mir leid, zu ungehobelt zu sein, aber Korporal Duncan wird sauer, wenn er sieht, dass ich meine Zeit mit der Heldin verschwende, also muss ich Euch einen schönen Tag wünschen.~
 @65120 = ~Kann jetzt nicht reden, tut mir leid … Muss diese Fässer bereitmachen.~
 @65121 = ~Die Waffen der Eindringlinge waren vergiftet, aber Tymora lächelt auf uns. Das Gift war schwach und lediglich für schon geschwächte Opfer tödlich. Imoens Herz schlägt stark genug.~ [BD65121]
-@65122 = ~Benutzt Euren Verstand, Ihr beide! Wir können dem nicht zustimmen. Die Berichte von Baldurs Tor besagten, dass jemand das Blut des Helden von einer Schwertklinge tropfen sehen wollte. Und jetzt will Caelar den Helden unter ihrer Kontrolle haben. Das gefällt mir nicht.~ [BD65122] ~Benutzt Euren Verstand, Ihr beide! Wir können dem nicht zustimmen. Die Berichte von Baldurs Tor besagten, dass jemand das Blut der Heldin von einer Schwertklinge tropfen sehen wollte. Und jetzt will Caelar die Heldin unter ihrer Kontrolle haben. Das gefällt mir nicht.~ [BD65122]
+@65122 = ~Benutzt Euren Verstand, Ihr beide! Wir können dem nicht zustimmen. Die Berichte von Baldurs Tor besagten, dass jemand für das Blut des Helden auf einem Schwert bezahlt hat. Und jetzt will Caelar den Helden unter ihrer Kontrolle haben. Das gefällt mir nicht.~ [BD65122] ~Benutzt Euren Verstand, Ihr beide! Wir können dem nicht zustimmen. Die Berichte von Baldurs Tor besagten, dass jemand für das Blut der Heldin auf einem Schwert bezahlt hat. Und jetzt will Caelar die Heldin unter ihrer Kontrolle haben. Das gefällt mir nicht.~ [BD65122]
 @65123 = ~Das Blut der Götter fließt durch die Adern unserer Freundin. Ihr Körper ist eine Quelle der Macht.~ [BD65123]
-@65124 = ~Jemand wollte das Blut der Bhaalbrut von einer Schwertklinge tropfen sehen? Warum? Ifearnan, was kann das bedeuten?~ [BD65124]
+@65124 = ~Jemand in Baldurs Tor hat für das Blut der Bhaalbrut bezahlt? Wozu? Ifearnan, was hat das zu bedeuten?~ [BD65124]
 @65125 = ~Beruhigt Euch, meine Herrin. Es ist wahrscheinlich ein Zufall, der nichts mit unseren Plänen zu tun hat. Wendet Euch an das Kind Bhaals. Macht ihm die Bedeutung seiner Kooperation klar.~ [BD65125]
 @65126 = ~So soll es sein. Ein jeder zurück ins Lager! Bereitet Euch auf einen Angriff vor!~ [BD65126]
 @65127 = ~Möge Tymora mit uns sein.~ [BD65127]
@@ -31085,7 +31093,7 @@ Mit dem Zurückweichen der Lakaien der Strahlenden Dame und der beendeten Gefahr
 @65156 = ~Unschuld! HA! Wir waren DABEI, <CHARNAME>. Ihr könnt uns nicht belügen.~ [BD65156]
 @65157 = ~Ihr habt Euch Euer Schicksal verdient. Wir waren Narren, das Kind Bhaals in unsere Reihen zu lassen. Skie Silberschild hat dafür mit ihrem Leben bezahlt. Ich werdet dafür mit Eurem bezahlen.~ [BD65157]
 @65159 = ~Das ist zu groß für uns, <CHARNAME>. Größer als die Flammende Faust oder auch meine Familie. Ihr wisst nicht, was oben passiert … Skies Ermordung, durchgeführt von keinem Geringeren als Sarevok Anchevs Bruder, hat Baldurs Tor ins Chaos gestürzt.~ [BD65159] ~Das ist zu groß für uns, <CHARNAME>. Größer als die Flammende Faust oder auch meine Familie. Ihr wisst nicht, was oben passiert … Skies Ermordung, durchgeführt von keinem Geringeren als Sarevok Anchevs Schwester, hat Baldurs Tor ins Chaos gestürzt.~ [BD65159]
-@65160 = ~Was ich denke, spielt keine Rolle. Baldurs Tor ist das einzige, was zählt. Es darf so nicht weitergehen.~ [BD65160]
+@65160 = ~Was ich denke, spielt keine Rolle. Baldurs Tor ist das Einzige, was zählt. Es darf so nicht weitergehen.~ [BD65160]
 @65161 = ~Bitte, Schael. Wenn Ihr jemals etwas für mich empfunden habt, könnt Ihr nicht … könnt Ihr nicht WIRKLICH glauben, dass ich diese Dinge getan habe.~
 @65162 = ~Verflucht seid Ihr, <CHARNAME>. Verflucht.~ [BD65162]
 @65163 = ~… Lauft!~ [BD65163]
@@ -31140,7 +31148,7 @@ Bence Duncan und seine Anhänger wurden getötet, aber sicherlich werden mehr S�
 @65194 = ~Ich verstehe. Ich werde den Frieden für Euch wiederherstellen, sodass Ihr wieder in Frieden ruhen könnt.~
 @65195 = ~Nun, das ist … verstörend, aber ich denke, das sollte keine Überraschung sein. Ich werde zurückkehren, wenn Korlasz verschwunden ist.~
 @65196 = ~Euer „ewiges“ Leben nähert sich dem Ende – einem Ende, das durch meine Hand herbeigeführt wird.~
-@65197 = ~Wenn Ihr hier bestattet wurdet, müsst Ihr einer von Korlasz’ Vorfahren sein. Wisst Ihr irgendetwas von ihr?~
+@65197 = ~Wenn Ihr hier bestattet wurdet, müsst Ihr einer von Korlasz’ Vorfahren sein. Wisst Ihr irgendetwas über sie?~
 @65198 = ~Korlasz … Ich kenne diesen Namen. Ihre Mutter war eine Magierin, ihr Vater ein Priester Bhaals. Als Bhaal starb, wandte sie sich in ihren Gebeten seiner ehemaligen Verbündeten Loviatar zu. Aber ihr Glaube konzentriert sich auf die Rückkehr von Bhaal … Sie dient der Maid der Schmerzen nur vorübergehend.~
 @65199 = ~Danke für die Information. Ich werde Euren Stab finden, Geist, sodass Ihr wieder ruhen könnt.~
 @65200 = ~Ich verstehe. Ich werde nun gehen.~
@@ -31288,14 +31296,14 @@ In der Nähe des Untergrundflusses bin ich auf einen Magier gestoßen, der Wasse
 @65400 = ~Andra wird die gegnerischen Truppenbewegungen beobachten. Wenn sie uns Nachricht gibt, könnt Ihr eine unserer Einheiten wählen, Euch zu unterstützen. Versucht, strategische Entscheidungen zu treffen. Wir werden so gut helfen, wie wir können.~
 @65401 = ~Durch die Gnade Ilmaters kann ich Euch herkömmliche Heilung anbieten, wie bei Tempeldiensten, aber auch speziellere Heilung. Ich kann Euren Körper, Euren Geist und Eure Seele wiederherstellen, so wie es der gute Schlaf einer Nacht tun könnte.~
 @65402 = ~Oh, das ist noch nich’ vorbei. Ich werd wieder mit Euch red’n.~ [BD65402]
-@65403 = ~Nur, dass wir uns richtig verstehen, <CHARNAME>, unsere Ressourcen sind limitiert und unser Hauptaugenmerk muss darauf liegen, die Burg einzunehmen. Wenn Ihr außerhalb dieses Lagers in Schwierigkeiten geratet, seid Ihr auf Euch allein gestellt. Wir haben einfach nicht das Personal für eine Rettungsmission, unabhängig davon, wie wertvoll die gefangen genommenen Personen sein mögen.~ [BD65403]
+@65403 = ~Nur dass wir uns richtig verstehen, <CHARNAME>, unsere Ressourcen sind limitiert und unser Hauptaugenmerk muss darauf liegen, die Burg einzunehmen. Wenn Ihr außerhalb dieses Lagers in Schwierigkeiten geratet, seid Ihr auf Euch allein gestellt. Wir haben einfach nicht das Personal für eine Rettungsmission, unabhängig davon, wie wertvoll die gefangen genommenen Personen sein mögen.~ [BD65403]
 @65404 = ~Es ist alles schiefgelaufen! Wir sollten Euer Blut bereits Tage zuvor besorgt haben, um das Portal zu öffnen. Als wir hierher marschiert sind, war unsere Anzahl Legion. Wir hatten niemals damit gerechnet, dass wir Burg Drachenspeer für so lange Zeit halten müssen, hatten niemals damit gerechnet, dass Ifearnan uns betrügen würde oder unsere Dame alleine und ohne Unterstützung in die Dunkelheit vorstürmen muss …~ [BD65404]
 @65406 = ~Mein Blut? Das ist der Grund, warum Caelar versucht hat, mich in Baldus Tor zu töten?~
 @65407 = ~Dumm, wie Ihr seid, seid Ihr also hinter ihr her.~
 @65408 = ~Es ist die Natur der Schafe, ihrer Schäferin zu folgen, auch wenn sie sie in den Untergang führt.~ [BD65408]
 @65409 = ~Ihr seid nicht besser als die Teufel, die diesen Höllenschlund bewohnen, Kind des Mordes. Ich werde liebend gerne sterben, um Euren Niedergang mit anzusehen.~ [BD65409]
 @65410 = ~Ihr mögt recht haben, aber ich danke Euch dennoch für Eure Hilfe. Lebt wohl.~ [BD65410]
-@65411 = ~Ihr kennt sie nicht so gut, wie ich es tue. Ihr könnt das nicht verstehen. Aber Ihr habt recht. Geht, tut, was Ihr tun müsst. Wir werden unseren eigenen Weg hier heraus finden.~ [BD65411]
+@65411 = ~Ihr kennt sie nicht so gut, wie ich es tue. Ihr könnt das nicht verstehen. Aber Ihr habt recht. Geht, tut, was Ihr tun müsst. Wir werden unseren eigenen Weg hier herausfinden.~ [BD65411]
 @65412 = ~Die Belagerung von Drachenspeer
 
 Trolle greifen das Lager an. Ich muss sie vernichten.
@@ -31932,7 +31940,7 @@ Ich bin zu Khalid zurückgekehrt und habe die Informationen, die ich erfahren ha
 @65966 = ~Oooh, sie sind so schön! Sie sehen aus wie kleine Glocken, oder?~
 @65967 = ~Hier, nehmt sie. Untersucht sie nach Herzenslust.~
 @65968 = ~In der Tat. Ich werde sie für Erste behalten.~
-@65969 = ~Ich denke, Spinnen sind ziemlich schwierig zu bekämpfen. JA, ADOY, IHR HABT MAL GEGEN EINEN GOBLIN GEKÄMPFT, ICH ERINNERE MICH. Hier sind dreizig Goldstücke.~
+@65969 = ~Ich denke, Spinnen sind ziemlich schwierig zu bekämpfen. JA, ADOY, IHR HABT MAL GEGEN EINEN GOBLIN GEKÄMPFT, ICH ERINNERE MICH. Hier sind dreißig Goldstücke.~
 @65971 = ~Andererseits, was will ich mit einem Spinnenbein? Nehmt es, ist schon in Ordnung.~
 @65972 = ~Ich werde es fürs Erste behalten.~
 @65973 = ~Sie muss ziemlich schwer aufzutreiben gewesen sein. Wie steht es mit fünfzig Goldstücken?~
@@ -32029,7 +32037,7 @@ Jegg Berghauer hat den Gegenstand aus Drachenschuppen fertiggestellt, den ich be
 @66043 = ~Habe ich Euch nicht gesagt, dass Ihr verschwinden sollt? Ich glaube, das habe ich, und doch seid Ihr noch hier. Ihr werdet nicht weiterleben, um noch einmal solch einen Fehler zu machen. Tötet sie alle!~
 @66044 = ~Ich bin nur froh, dass ich helfen konnte. Nun geht Eures Weges.~
 @66045 = ~Ich hatte gehofft, dass Ihr etwas bei Euch habt, was meine Zeit wert wäre. Wenn nicht, dann verschwindet!~
-@66046 = ~Lasst uns hier verschwinden.~
+@66046 = ~Lass uns hier verschwinden.~
 @66047 = ~Sie haben recht. Die Oberfläche ist kein Ort für junge Drow. Ihr werdet dort nichts als Eurer Verderben finden.~ [BD66047]
 @66048 = ~Wir werden überleben, solange wie Kaelet mich beschützt.~
 @66049 = ~Wenn Ihr nicht nach Hause gehen wollt, solltet Ihr das auch nicht tun müssen. Ich werde mir etwas ausdenken, um Euch zu helfen.~
@@ -33639,7 +33647,7 @@ Hauptmann Corwin glaubt, dass es das Beste ist, wenn wir zum Herzogspalast zurü
 Es liegt an mir, was mit den eingeschlossenen Gefangenen geschehen soll.
 
 Ich habe die vermisste Patrouille gefunden, aber sie fürs Erste nicht befreit. Ich kann sie freilassen oder sie töten, ganz wie ich will. Es macht keinen Unterschied.~
-@67303 = ~Diese gewaltige Statue von Bhaal, dem toten Gott des Mordes, blickt die gesamte Länge der Eberfellbrücke entlang zu einem gleichermaßen imposanten Steinbildnis von Cyric, dem Verrückten Gott, welcher ihn getötet hat.~
+@67303 = ~Diese gewaltige Statue von Bhaal, des toten Gottes des Mordes, blickt die gesamte Länge der Eberfellbrücke entlang zu einem gleichermaßen imposanten Steinbildnis von Cyric, des Verrückten Gottes, welcher ihn getötet hat.~
 @67304 = ~Eine riesige Statue von Cyric steht am nördlichen Ende der Eberfellbrücke. Sein Arm ist ausgestreckt und zeigt auf die gigantische Steinfigur, die ihn vom südlichen Ende der Brücke her anklagend anschaut.~
 @67305 = ~Indem Ihr Mitleid gezeigt habt, habt Ihr Schwäche offenbart. Als Ihr mit Caelar Silberweiß gesprochen habt, wolltet Ihr diplomatisch sein und habt ein Ende des „Schadens, der am ganzen Land angerichtet wurde“ gefordert. Glaubt Ihr, Eure Feinde verstehen das Konzept des Mitgefühls? Denkt Ihr, sie scheren sich um ein übergeordnetes Wohl?~ [BD67305]
 @67306 = ~Mitgefühl und Stärke sind nicht unvereinbar. Ich werde so vielen Leuten helfen, wie ich kann. Das lässt mich nicht schwach sein.~
@@ -34117,7 +34125,7 @@ Der Leichnam Gurn Kaltherd wurde durch meine Hand zerstört.~
 @67599 = ~Neera! Ihr dürft nicht sterben, nicht so. Es ist nicht annähernd genug Feuer involviert!~
 @67600 = ~Bei meinen glänzenden Stiefelschnallen, das ist mal ein Wort! Wobei, das erinnert mich daran, dass ich wieder mal meine Stiefelschnallen putzen müsste.~ [BD67600]
 @67601 = ~Ich bin wirklich ziemlich toll, oder?~ [BD67601]
-@67602 = ~Kommt schon, da habt Ihr doch was besseres auf Lager. Das eine Beleidigung zu nennen, ist eine Beleidigung für Beleidigungen! Gebt mir Euer Schlimmstes!~ [BD67602]
+@67602 = ~Kommt schon, da habt Ihr doch was Besseres auf Lager. Das eine Beleidigung zu nennen, ist eine Beleidigung für Beleidigungen! Gebt mir Euer Schlimmstes!~ [BD67602]
 @67603 = ~Vertraut mir, die Dinge sind auf die Art VIEL interessanter.~ [BD67603]
 @67604 = ~Eure Moral – Euer F-Fehlen von Moral – beunruhigt mich.~ [BD67604]
 @67605 = ~W-Warum wir Euch bei uns behalten, ist mir ein Rätsel.~ [BD67605]
@@ -35702,7 +35710,7 @@ Gewicht: 15~
 
 EIGENSCHAFTEN:
 
-Wenn der Träger hilflos wird (z. B. durch den Zauber „Personen festhalten“), wird er automatisch für 1 Phase unsichtbar.
+Wenn der Träger hilflos wird (zum Beispiel durch den Zauber „Personen festhalten“), wird er automatisch für 1 Phase unsichtbar.
 
 Im Schatten verstecken: +20 %
 
@@ -35732,7 +35740,7 @@ Typ: 2-händig
 Mindeststärke: 6
 
 Gewicht: 2~
-@69235 = ~Ein Lederharnisch wird aus der dicken Haut eines großen Tieres hergestellt (z. B. eines Elefanten) oder aus mehreren Schichten des Leders kleinerer Tiere, etwa von Kühen. Weil Lederharnische äußerst schwer und unflexibel sind, werden sie in hoch entwickelten menschlichen Kulturen kaum verwendet. Bei den humanoiden Barbarenhorden in den dunklen Wäldern und schwülen Dschungeln der Welt sind sie jedoch weit verbreitet. Ein Lederharnisch bietet zwar einen besseren Schutz als eine Lederrüstung, aber man muss sich auch mit dem üblen Geruch und dem schäbigen Aussehen abfinden, um ihn effektiv tragen zu können. Diebe können diese Rüstung zwar tragen, müssen dann aber einen Malus auf viele ihrer Diebesfähigkeiten hinnehmen. Diese Rüstung ist verzaubert und gewährt dem Träger zusätzlichen Schutz.
+@69235 = ~Ein Lederharnisch wird aus der dicken Haut eines großen Tieres hergestellt (zum Beispiel eines Elefanten) oder aus mehreren Schichten des Leders kleinerer Tiere, etwa von Kühen. Weil Lederharnische äußerst schwer und unflexibel sind, werden sie in hoch entwickelten menschlichen Kulturen kaum verwendet. Bei den humanoiden Barbarenhorden in den dunklen Wäldern und schwülen Dschungeln der Welt sind sie jedoch weit verbreitet. Ein Lederharnisch bietet zwar einen besseren Schutz als eine Lederrüstung, aber man muss sich auch mit dem üblen Geruch und dem schäbigen Aussehen abfinden, um ihn effektiv tragen zu können. Diebe können diese Rüstung zwar tragen, müssen dann aber einen Malus auf viele ihrer Diebesfähigkeiten hinnehmen. Diese Rüstung ist verzaubert und gewährt dem Träger zusätzlichen Schutz.
 
 EIGENSCHAFTEN:
 
@@ -36435,7 +36443,7 @@ Ich werde aus der Stadt eskortiert, sobald ich mein Hab und Gut beisammen habe.
 
 Der Rat der Vier hat entschieden mich freizulassen, auch wenn nicht auf die Art und Weise, die ich mir erhofft hatte. Sobald ich mein Hab und Gut aus dem Keller des Hauptquartiers der Flammenden Faust beisammen habe, muss ich aus der Stadt verschwinden, möglicherweise für immer.~
 @69839 = ~Folgt mir!~ [BD69839]
-@69841 = ~Ich hatte gedacht, Ihr wärt ein weiterer Sarevok. Ich glaube, ich lag falsch.~ [BD69841]
+@69841 = ~Ich hatte gedacht, Ihr wärt kein weiterer Sarevok. Ich glaube, ich lag falsch.~ [BD69841]
 @69842 = ~Eure Taten werden Euch noch früh genug einholen.~ [BD69842]
 @69843 = ~Das ist eine Sauerei. Nach allem, was Ihr für die Stadt getan habt, ist das alles, was Ihr erwarten könnt? Das ist nicht richtig, sage ich.~ [BD69843]
 @69844 = ~Verschwindet von hier, Bhaalbrut. Die Stadt hat schon genug Probleme ohne Euch.~ [BD69844]
@@ -37771,8 +37779,8 @@ Die zerfetzten Überbleibsel der Seiten des Buches bieten keinerlei weitergehend
 @71112 = ~Ha, ich denke nicht.~
 @71113 = ~Ein Haufen losen Gerölls mit einem Versteck darunter.~
 @71114 = ~(Nirgendwo in der Höhlendecke könnt Ihr eine Schwachstelle entdecken, aber wenn man der Steinrute Glauben schenken will, dann dürfte das Platzieren des Fasses „Kawumm!“ an dieser Stelle einen verheerenden Effekt auf die Drachenspeer-Verteidigungen des Kreuzzugs haben.)~
-@71115 = ~Das Fass mit „Kawumm!“ hier platzieren.~
-@71116 = ~Das Fass für den Moment behalten.~
+@71115 = ~(Das Fass mit „Kawumm!“ hier platzieren.)~
+@71116 = ~(Das Fass für den Moment behalten.)~
 @71117 = ~Die Belagerung von Drachenspeer
 
 Ich muss das Fass mit „Kawumm!“ an der lokalisierten Stelle platzieren.
@@ -37892,7 +37900,7 @@ Die Milizsoldaten aus Dolchfurt, die Probleme mit ihrem kommandierenden Offizier
 @71172 = ~Also fürchtet Ihr Euch vor nichts?~
 @71173 = ~Ich habe keine weiteren Fragen.~
 @71174 = ~Benutze keine feigen Tricks oder unehrenhafte Manöver. Man muss alle, denen das Potenzial für Heldenmut innewohnt, respektieren. Selbst den Feind, dessen Leben man gezwungen ist zu nehmen.~
-@71175 = ~Tut dies und Tempus wird Euch mit Wohlwollen betrachten, da Ihr Eure Herdstelle verteidigt habt und Euren Kopf noch hoch erhoben tragen könnt.~
+@71175 = ~Tut dies und Tempus wird Euch mit Wohlwollen betrachten, da Ihr Eure Herdstelle verteidigt habt und Euren Kopf noch hocherhoben tragen könnt.~
 @71176 = ~Also warum folgt IHR Tempus?~
 @71177 = ~„Niemals vor einem Kampf davonlaufen“? Also sich niemals zurückziehen?~
 @71178 = ~Also fürchtet Ihr Euch vor nichts?~

@@ -18,11 +18,11 @@ INHALT
 1  VERSION
 
 
-Diese Übersetzung ist auf dem Stand vom 2025-12-29. Die originalen deutschen Übersetzungen wurden in den nachfolgenden Anzahlen an Strings verändert:
+Diese Übersetzung ist auf dem Stand vom 2026-12-05. Die originalen deutschen Übersetzungen wurden in den nachfolgenden Anzahlen an Strings verändert:
 
-- BG1:EE: 5412
-- BG:SoD: 29900
-- BG2:EE: 24885
+- BG1:EE: 5568
+- BG:SoD: 29906
+- BG2:EE: 25975
 
 
 2  INHALTE
@@ -100,6 +100,9 @@ Diese Übersetzung ist auf dem Stand vom 2025-12-29. Die originalen deutschen Ü
 
 - Vereinheitlichung der Beschreibung des Effekts Handlungsfreiheit und
 
+– Vereinheitlichung der Schreibweise von Calimhafen
+  („Calimshafen“ -> „Calimhafen“),
+
 - Vereinheitlichung des Geschlechts von Abyss
   („die Abyss“ -> „der Abyss“).
 
@@ -150,6 +153,9 @@ Diese Übersetzung ist auf dem Stand vom 2025-12-29. Die originalen deutschen Ü
 
 - Korrektur des Dialogs mit Aldeth Sashenstar #1071
   („Nicht viel, aber warum haltet Ihr Eure Jubiläumsfeier in einer solchen Zeit ab?“ -> „Das hört sich nicht gut an. Ich denke, wir sollten so schnell wie möglich von hier verschwinden.“),
+
+- Übersetzung des Namens von Rededge
+  („Rededge“ -> „Rotkante“),
 
 - Geändeter Name der Kurtisane Sugar 
   („Sugar“ -> „Angelique“) und
@@ -305,6 +311,10 @@ Unterschiede dieser Übersetzung gegenüber der offiziellen Übersetzung sind zu
 - Übersetzung des Namens von Keldorn Firecam
   („Firecam“ -> „Feuerkam“),
 
+- Übersetzung des Namens von Plath Rededge
+  („Plath Rededge“ -> „Plath Rotkante“),
+
+
 - Vereinheitlichung von Jierdan Firkraags Namen
   („Jeirdan“ -> „Jierdan“),
 
@@ -340,6 +350,9 @@ Unterschiede dieser Übersetzung gegenüber der offiziellen Übersetzung sind zu
 
 - Vereinheitlichung der Schreibweise des Relikt der Heiligen
   („Reliquie der Heiligkeiten“ -> „Relikt der Heiligen“),
+
+- Vereinheitlichung der Schreibweise von Meerestrollen
+  („Seetroll/Meerestroll“ -> „Meerestroll“),
 
 - Vereinheitlichung der Schreibweise des Höchst Ehrenwerten Ordens des Strahlenden Herzens
   („Orden des Höchst Strahlenden Herzens“ -> „Höchst Ehrenwerter Orden des Strahlenden Herzens“).
